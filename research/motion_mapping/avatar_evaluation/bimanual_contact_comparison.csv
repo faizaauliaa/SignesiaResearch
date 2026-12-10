@@ -1,0 +1,11 @@
+﻿video,stage,bimanual_active_frames,contact_target_frames,mean_contact_dist_cm,min_contact_dist_cm,contact_hit_le_3cm_pct
+a,Before_ContactSolver,35,10,12.174,2.368,10.0
+a,After_ContactSolver,35,10,4.085,0.649,30.0
+abjad,Before_ContactSolver,68,44,7.221,0.339,20.45
+abjad,After_ContactSolver,68,44,2.791,0.23,75.0
+acak,Before_ContactSolver,47,41,8.055,0.406,29.27
+acak,After_ContactSolver,47,41,3.172,0.36,60.98
+adab,Before_ContactSolver,77,12,4.482,0.365,41.67
+adab,After_ContactSolver,77,12,1.952,0.472,75.0
+adaptasi,Before_ContactSolver,108,50,4.626,0.568,62.0
+adaptasi,After_ContactSolver,108,50,2.008,0.252,74.0

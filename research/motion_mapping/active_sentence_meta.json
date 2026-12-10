@@ -1,19 +1,29 @@
 {
-  "sentence": "saya mau belajar sekarang",
+  "sentence": "Aku mau belajar sekarang. Bagaimana adaptasi abjad?",
+  "num_sentences": 2,
   "words": [
     "saya",
     "mau",
     "belajar",
-    "sekarang"
+    "sekarang",
+    "bagaimana",
+    "adaptasi",
+    "abjad"
   ],
   "missing": [],
-  "total_frames": 328,
+  "skipped_function_words": [],
+  "fps": 30,
+  "total_frames": 647,
+  "duration_seconds": 21.57,
+  "duration_human": "21.6 detik",
   "transition_frames": 8,
+  "sentence_pause_frames": 12,
   "trim_idle": true,
   "segments": [
     {
       "index": 1,
       "word": "saya",
+      "sentence_index": 1,
       "start_frame": 1,
       "end_frame": 49,
       "num_frames": 49
@@ -21,6 +31,7 @@
     {
       "index": 2,
       "word": "mau",
+      "sentence_index": 1,
       "start_frame": 58,
       "end_frame": 137,
       "num_frames": 80
@@ -28,6 +39,7 @@
     {
       "index": 3,
       "word": "belajar",
+      "sentence_index": 1,
       "start_frame": 146,
       "end_frame": 229,
       "num_frames": 84
@@ -35,9 +47,42 @@
     {
       "index": 4,
       "word": "sekarang",
+      "sentence_index": 1,
       "start_frame": 238,
       "end_frame": 328,
       "num_frames": 91
+    },
+    {
+      "index": 5,
+      "word": "bagaimana",
+      "sentence_index": 2,
+      "start_frame": 349,
+      "end_frame": 432,
+      "num_frames": 84
+    },
+    {
+      "index": 6,
+      "word": "adaptasi",
+      "sentence_index": 2,
+      "start_frame": 441,
+      "end_frame": 561,
+      "num_frames": 121
+    },
+    {
+      "index": 7,
+      "word": "abjad",
+      "sentence_index": 2,
+      "start_frame": 570,
+      "end_frame": 647,
+      "num_frames": 78
     }
-  ]
+  ],
+  "rig_metrics": {
+    "intra_word_angular_step_deg": 2.2003,
+    "transition_angular_step_deg": 1.2603,
+    "coarticulation_step_ratio": 0.5728,
+    "bimanual_contact_frames": 206,
+    "bimanual_contact_mean_dist_m": 0.04727,
+    "bimanual_contact_hit_pct": 51.94
+  }
 }

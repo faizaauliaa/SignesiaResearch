@@ -79,38 +79,25 @@ def build_vocabulary_index(save=True) -> dict:
 
 
 def _candidate_indonesian_stems(word: str) -> list[str]:
-    """Menghasilkan kandidat kata dasar sederhana untuk bahasa Indonesia."""
-    candidates = [word]
-    suffixes = ("nya", "lah", "kah", "kan", "an", "i")
-    prefixes = ("meng", "meny", "men", "mem", "me", "peng", "peny", "pen", "pem", "ber", "ter", "per", "di", "ke", "se")
+    """Kandidat kata dasar bahasa Indonesia (didelegasikan ke signesia_lexicon)."""
+    from signesia_lexicon import candidate_stems
+    return candidate_stems(word)
 
-    for suf in suffixes:
-        if word.endswith(suf) and len(word) - len(suf) >= 3:
-            candidates.append(word[: -len(suf)])
 
-    base_list = list(candidates)
-    for w in base_list:
-        for pre in prefixes:
-            if w.startswith(pre) and len(w) - len(pre) >= 3:
-                candidates.append(w[len(pre) :])
-                # Nasal replacement recovery (e.g. menulis -> tulis, membaca -> baca, memakai -> pakai)
-                if pre in ("men", "pen"):
-                    candidates.append("t" + w[len(pre) :])
-                elif pre in ("mem", "pem"):
-                    candidates.append("p" + w[len(pre) :])
-                elif pre in ("meny", "peny"):
-                    candidates.append("s" + w[len(pre) :])
-                elif pre in ("meng", "peng"):
-                    candidates.append("k" + w[len(pre) :])
-
-    # Remove duplicates preserving order
-    seen = set()
-    unique = []
-    for c in candidates:
-        if c not in seen:
-            seen.add(c)
-            unique.append(c)
-    return unique
+def resolve_text_plan(
+    text: str,
+    allow_fingerspelling: bool = True,
+    skip_function_words: bool = True,
+    vocab_set: set[str] | None = None,
+) -> dict:
+    """
+    Memetakan kata/kalimat/paragraf ke rencana peragaan glosa dataset
+    (frasa, sinonim, kata ulang, imbuhan, angka, kata fungsi, ejaan jari).
+    """
+    from signesia_lexicon import resolve_text
+    if vocab_set is None:
+        vocab_set = set(build_vocabulary_index(save=False)["all_words"])
+    return resolve_text(text, vocab_set, allow_fingerspelling, skip_function_words)
 
 
 def resolve_sentence_tokens(
@@ -119,43 +106,16 @@ def resolve_sentence_tokens(
     vocab_set: set[str] | None = None,
 ) -> list[dict]:
     """
-    Memecah kalimat menjadi daftar kata/token yang dapat diperagakan oleh avatar.
+    Kompatibilitas lama: daftar token datar (termasuk yang missing).
     """
-    if vocab_set is None:
-        vocab = build_vocabulary_index(save=False)
-        vocab_set = set(vocab["all_words"])
-
-    raw_tokens = re.findall(r"[a-zA-Z0-9]+", sentence.lower())
-    resolved = []
-
-    for token in raw_tokens:
-        matched = None
-        for cand in _candidate_indonesian_stems(token):
-            if cand in vocab_set:
-                matched = cand
-                break
-
-        if matched is not None:
-            resolved.append({
-                "input_token": token,
-                "word": matched,
-                "match_type": "exact" if matched == token else "stem",
-            })
-        elif allow_fingerspelling:
-            letters = [ch for ch in token if ch in vocab_set]
-            if letters:
-                for ch in letters:
-                    resolved.append({
-                        "input_token": token,
-                        "word": ch,
-                        "match_type": "fingerspell",
-                    })
-            else:
-                resolved.append({"input_token": token, "word": None, "match_type": "missing"})
-        else:
-            resolved.append({"input_token": token, "word": None, "match_type": "missing"})
-
-    return resolved
+    plan = resolve_text_plan(sentence, allow_fingerspelling, True, vocab_set)
+    flat = []
+    for s in plan["sentences"]:
+        for t in s["tokens"]:
+            if t["match_type"] == "function_word_skipped":
+                continue
+            flat.append({**t, "sentence_index": s["index"]})
+    return flat
 
 
 def is_word_ready(word: str) -> tuple[bool, str]:
@@ -379,6 +339,22 @@ def extract_word_from_video(word: str, use_gcn_gru: bool = True) -> Path:
     valid = np.stack(valid_list, axis=0)
     ts_arr = np.array(timestamps_list, dtype=np.float64)
 
+    # Samakan FPS ke 30 (FPS mayoritas dataset & FPS playback Blender) agar tempo
+    # isyarat avatar identik dengan signer asli (contoh: video 50 fps di-resample).
+    if abs(fps - 30.0) > 0.5 and coords.shape[0] >= 2:
+        dur_ms = ts_arr[-1]
+        new_ts = np.arange(0.0, dur_ms + 1e-6, 1000.0 / 30.0)
+        src_pos = ts_arr / (1000.0 / fps)
+        tgt_pos = new_ts / (1000.0 / fps)
+        lo = np.clip(np.floor(tgt_pos).astype(int), 0, coords.shape[0] - 1)
+        hi = np.clip(lo + 1, 0, coords.shape[0] - 1)
+        a = (tgt_pos - lo)[:, None, None]
+        coords = (1.0 - a) * coords[lo] + a * coords[hi]
+        valid = valid[lo] & valid[hi]
+        ts_arr = new_ts
+        timestamps_list = [float(t) for t in new_ts]
+        del src_pos
+
     if use_gcn_gru:
         coords = _refine_with_gcn_gru_if_available(coords, valid)
 
@@ -428,42 +404,61 @@ def prepare_sentence_words(
     sentence: str,
     allow_fingerspelling: bool = True,
     use_gcn_gru: bool = True,
+    skip_function_words: bool = True,
+    progress: bool = False,
 ) -> dict:
-    """Memastikan seluruh kata pada kalimat sudah terekstrak/siap untuk Blender."""
+    """
+    Memastikan seluruh glosa pada kalimat/paragraf sudah terekstrak/siap untuk Blender.
+    Mengembalikan rencana peragaan (plan) + daftar kata datar (kompatibel lama).
+    """
     vocab = build_vocabulary_index(save=True)
     vocab_set = set(vocab["all_words"])
-    tokens = resolve_sentence_tokens(
-        sentence, allow_fingerspelling=allow_fingerspelling, vocab_set=vocab_set
-    )
+    plan = resolve_text_plan(sentence, allow_fingerspelling, skip_function_words, vocab_set)
 
-    extracted = []
-    reused = []
-    missing = []
-
-    for item in tokens:
-        w = item["word"]
-        if w is None:
-            missing.append(item["input_token"])
-            continue
+    extracted, reused, failed = [], [], []
+    unique_words = list(dict.fromkeys(item["word"] for item in plan["sequence"]))
+    for n, w in enumerate(unique_words, start=1):
         ready, src_path = is_word_ready(w)
         if ready:
-            item["data_path"] = src_path
             reused.append(w)
-        else:
-            out_csv = extract_word_from_video(w, use_gcn_gru=use_gcn_gru)
-            item["data_path"] = str(out_csv)
+            continue
+        if progress:
+            print(f"  [EKSTRAKSI {n}/{len(unique_words)}] {w}.mp4 -> MediaPipe + GCN+GRU + Z-Filter ...", flush=True)
+        try:
+            extract_word_from_video(w, use_gcn_gru=use_gcn_gru)
             extracted.append(w)
+        except Exception as exc:  # video rusak / tidak terbaca
+            failed.append(w)
+            if progress:
+                print(f"    -> gagal: {exc}")
 
-    # Refresh cache list in vocabulary index
+    if failed:
+        plan["sequence"] = [s for s in plan["sequence"] if s["word"] not in failed]
+    for item in plan["sequence"]:
+        item["data_path"] = is_word_ready(item["word"])[1]
+
     build_vocabulary_index(save=True)
+
+    missing = []
+    skipped = []
+    for s in plan["sentences"]:
+        for t in s["tokens"]:
+            if t["match_type"] == "missing":
+                missing.append(t["input_token"])
+            elif t["match_type"] == "function_word_skipped":
+                skipped.append(t["input_token"])
 
     return {
         "sentence": sentence,
-        "tokens": tokens,
-        "words": [t["word"] for t in tokens if t["word"] is not None],
+        "plan": plan,
+        "tokens": plan["sequence"],
+        "words": [t["word"] for t in plan["sequence"]],
+        "sentence_indices": [t["sentence_index"] for t in plan["sequence"]],
         "extracted_now": sorted(set(extracted)),
         "reused_cached": sorted(set(reused)),
-        "missing": sorted(set(missing)),
+        "failed": sorted(set(failed)),
+        "missing": sorted(set(missing + failed)),
+        "skipped_function_words": skipped,
     }
 
 

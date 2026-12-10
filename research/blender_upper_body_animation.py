@@ -43,7 +43,9 @@ DEFAULT_VIDEO = "adaptasi"
 DEFAULT_SOURCE = "gcn_gru"       # Pilihan: "gcn_gru", "ground_truth", "sg_centered", "kalman_causal"
 DEFAULT_ZFILTER_PRESET = "offline"  # Pilihan: "offline" (Savitzky-Golay W=7,p=2), "realtime", "ultra_smooth"
 DEFAULT_TRANSITION_FRAMES = 8
+DEFAULT_SENTENCE_PAUSE_FRAMES = 12
 DEFAULT_TRIM_IDLE = True
+PLAYBACK_FPS = 30
 ARMATURE_NAME = "Armature"
 SAVE_BLEND_COPY = False
 
@@ -134,11 +136,13 @@ def parse_cli_args():
     sentence = ""
     source = DEFAULT_SOURCE
     transition_frames = DEFAULT_TRANSITION_FRAMES
+    sentence_pause_frames = DEFAULT_SENTENCE_PAUSE_FRAMES
     trim_idle = DEFAULT_TRIM_IDLE
     allow_fingerspell = True
     save_copy = SAVE_BLEND_COPY
     embed_script = False
     save_main = False
+    eval_bimanual = False
 
     if "--" in sys.argv:
         args = sys.argv[sys.argv.index("--") + 1 :]
@@ -156,6 +160,9 @@ def parse_cli_args():
             elif args[i] == "--transition" and i + 1 < len(args):
                 transition_frames = max(0, int(args[i + 1]))
                 i += 2
+            elif args[i] == "--pause" and i + 1 < len(args):
+                sentence_pause_frames = max(0, int(args[i + 1]))
+                i += 2
             elif args[i] == "--no-trim":
                 trim_idle = False
                 i += 1
@@ -171,6 +178,9 @@ def parse_cli_args():
             elif args[i] == "--embed":
                 embed_script = True
                 i += 1
+            elif args[i] == "--eval-bimanual":
+                eval_bimanual = True
+                i += 1
             else:
                 i += 1
 
@@ -179,11 +189,13 @@ def parse_cli_args():
         "sentence": sentence,
         "source": source,
         "transition_frames": transition_frames,
+        "sentence_pause_frames": sentence_pause_frames,
         "trim_idle": trim_idle,
         "allow_fingerspell": allow_fingerspell,
         "save_copy": save_copy,
         "embed_script": embed_script,
         "save_main": save_main,
+        "eval_bimanual": eval_bimanual,
     }
 
 
@@ -778,10 +790,15 @@ def compute_word_bone_quaternions(
     L1_arm,
     L2_arm,
     trim_idle=False,
+    contact_log=None,
+    use_contact_solver=True,
 ):
     """
     Menghitung daftar rotasi quaternion seluruh tulang aktif untuk setiap frame
     pada satu kata menggunakan 2-Bone Arm IK + Bimanual Contact Solver + Finger Hinge.
+    contact_log (opsional): list yang diisi per frame dengan
+        {"src_gap": jarak target tangan kiri-kanan di ruang avatar, "weight": bobot kontak}
+        atau None jika kedua tangan tidak terdeteksi.
     """
     all_pts, all_valid = extract_all_frames(
         rows,
@@ -900,7 +917,14 @@ def compute_word_bone_quaternions(
                         j_best = j
 
             contact_weight = max(0.0, min(1.0, (0.095 - best_d2d) / 0.065))
-            if contact_weight > 0.0:
+            if contact_log is not None:
+                contact_log.append({
+                    "src_gap": float(best_d2d * scale_arm),
+                    "weight": float(contact_weight),
+                    "i": i_best,
+                    "j": j_best,
+                })
+            if contact_weight > 0.0 and use_contact_solver:
                 wL_curr = armature.pose.bones["wrist.L"].head.copy()
                 wR_curr = armature.pose.bones["wrist.R"].head.copy()
                 pL_i = get_avatar_hand_lm_pos(armature, "L", i_best)
@@ -943,6 +967,8 @@ def compute_word_bone_quaternions(
                 apply_hand_and_fingers_pose(
                     armature, pts, valid, palm_normal_l, palm_normal_r, last_valid_rotations
                 )
+        elif contact_log is not None:
+            contact_log.append(None)
 
         if has_arm_l:
             for b in ("upperarm01.L", "upperarm02.L", "lowerarm01.L", "lowerarm02.L"):
@@ -960,36 +986,54 @@ def compute_word_bone_quaternions(
     return smooth_quaternion_dict_sequence(word_quats, active_bones)
 
 
-def stitch_sentence_quaternions(word_sequences, bone_names, transition_frames=8):
+def stitch_sentence_quaternions(word_sequences, bone_names, transition_frames=8,
+                                sentence_pause_frames=DEFAULT_SENTENCE_PAUSE_FRAMES):
     """
-    Menyambungkan daftar sekuens kata [(kata, quats_list), ...] menjadi satu sekuens kalimat
-    utuh dengan transisi koartikulasi Cosine-Eased Quaternion SLERP di setiap batas kata.
+    Menyambungkan daftar sekuens kata [(kata, quats_list[, sentence_index[, contact_log]]), ...]
+    menjadi satu sekuens paragraf utuh:
+      - Antar kata dalam 1 kalimat  : transisi koartikulasi Cosine-Eased Quaternion SLERP
+      - Antar kalimat (titik/!/?)   : tahan pose akhir (jeda kalimat) + transisi SLERP
+    Mengembalikan (full_quats, segments, frame_info) di mana frame_info per frame berisi
+    tipe frame ("sign" / "transition" / "pause"), indeks kata, dan log kontak sumber.
     """
     full_quats = []
     segments = []
+    frame_info = []
+    prev_sent = None
 
-    for w_idx, (word, q_seq) in enumerate(word_sequences):
+    for w_idx, entry in enumerate(word_sequences):
+        word, q_seq = entry[0], entry[1]
+        sent_idx = entry[2] if len(entry) > 2 else 1
+        c_log = entry[3] if len(entry) > 3 else None
         if not q_seq:
             continue
 
-        if w_idx > 0 and full_quats and transition_frames > 0:
-            q_prev = full_quats[-1]
-            q_next = q_seq[0]
-            for k in range(1, transition_frames + 1):
-                alpha = k / float(transition_frames + 1)
-                # Cosine Ease-In-Out agar percepatan transisi lembut dari 0 -> puncak -> 0
-                ease_t = 0.5 * (1.0 - math.cos(math.pi * alpha))
-                trans_frame = {}
-                for b in bone_names:
-                    qa = q_prev[b]
-                    qb = q_next[b]
-                    if qa.dot(qb) < 0.0:
-                        qb = -qb
-                    trans_frame[b] = qa.slerp(qb, ease_t)
-                full_quats.append(trans_frame)
+        if full_quats:
+            new_sentence = prev_sent is not None and sent_idx != prev_sent
+            if new_sentence and sentence_pause_frames > 0:
+                hold = full_quats[-1]
+                for _ in range(sentence_pause_frames):
+                    full_quats.append({b: hold[b].copy() for b in bone_names})
+                    frame_info.append({"type": "pause", "seg": None, "contact": None})
+            if transition_frames > 0:
+                q_prev = full_quats[-1]
+                q_next = q_seq[0]
+                for k in range(1, transition_frames + 1):
+                    alpha = k / float(transition_frames + 1)
+                    # Cosine Ease-In-Out agar percepatan transisi lembut dari 0 -> puncak -> 0
+                    ease_t = 0.5 * (1.0 - math.cos(math.pi * alpha))
+                    trans_frame = {}
+                    for b in bone_names:
+                        qa = q_prev[b]
+                        qb = q_next[b]
+                        if qa.dot(qb) < 0.0:
+                            qb = -qb
+                        trans_frame[b] = qa.slerp(qb, ease_t)
+                    full_quats.append(trans_frame)
+                    frame_info.append({"type": "transition", "seg": None, "contact": None})
 
         start_f = len(full_quats) + 1  # Blender frame 1-based
-        for frame_d in q_seq:
+        for f_i, frame_d in enumerate(q_seq):
             # Pastikan kontinuitas hemisphere dengan frame sebelumnya
             if full_quats:
                 prev_d = full_quats[-1]
@@ -1002,17 +1046,21 @@ def stitch_sentence_quaternions(word_sequences, bone_names, transition_frames=8)
                 full_quats.append(fixed_d)
             else:
                 full_quats.append({b: frame_d[b].copy() for b in bone_names})
+            c = c_log[f_i] if (c_log is not None and f_i < len(c_log)) else None
+            frame_info.append({"type": "sign", "seg": len(segments) + 1, "contact": c})
         end_f = len(full_quats)
 
         segments.append({
             "index": len(segments) + 1,
             "word": word,
+            "sentence_index": sent_idx,
             "start_frame": start_f,
             "end_frame": end_f,
             "num_frames": end_f - start_f + 1,
         })
+        prev_sent = sent_idx
 
-    return full_quats, segments
+    return full_quats, segments, frame_info
 
 
 def prepare_armature_for_baking(action_name):
@@ -1056,6 +1104,8 @@ def prepare_armature_for_baking(action_name):
 
 def write_keyframes_and_finalize(armature, full_quats, active_bones, segments=None):
     scene = bpy.context.scene
+    scene.render.fps = PLAYBACK_FPS
+    scene.render.fps_base = 1.0
     n_frames = len(full_quats)
     scene.frame_start = 1
     scene.frame_end = n_frames
@@ -1121,29 +1171,44 @@ def apply_upper_body_animation(video, source):
     return len(word_quats), len(active_bones)
 
 
-def ensure_sentence_words_ready(sentence, allow_fingerspell=True):
+def ensure_sentence_words_ready(sentence, allow_fingerspell=True, skip_function_words=True):
     """
-    Mengecek apakah seluruh kata pada kalimat sudah tersedia di cache/prediksi/sampel.
+    Mengecek apakah seluruh kata pada kalimat/paragraf sudah tersedia di cache/prediksi/sampel.
+    Mengembalikan rencana penuh (plan, words, sentence_indices, missing, dll).
     Jika ada kata baru dari 1.033 video dataset yang belum diekstrak, otomatis
     memanggil sentence_word_extractor.py via .venv Python.
     """
-    from sentence_word_extractor import resolve_sentence_tokens, is_word_ready, build_vocabulary_index
+    from sentence_word_extractor import resolve_text_plan, is_word_ready, build_vocabulary_index
 
     vocab = build_vocabulary_index(save=False)
-    tokens = resolve_sentence_tokens(
+    plan = resolve_text_plan(
         sentence,
         allow_fingerspelling=allow_fingerspell,
+        skip_function_words=skip_function_words,
         vocab_set=set(vocab["all_words"]),
     )
-    resolved_words = [t["word"] for t in tokens if t["word"] is not None]
-    missing_tokens = [t["input_token"] for t in tokens if t["word"] is None]
+    seq = plan["sequence"]
+    resolved_words = [t["word"] for t in seq]
+    sent_indices = [t["sentence_index"] for t in seq]
+    missing_tokens = []
+    skipped_tokens = []
+    for s in plan["sentences"]:
+        for t in s["tokens"]:
+            if t["match_type"] == "missing":
+                missing_tokens.append(t["input_token"])
+            elif t["match_type"] == "function_word_skipped":
+                skipped_tokens.append(t["input_token"])
 
     need_extract = [w for w in resolved_words if not is_word_ready(w)[0]]
     if not need_extract:
         return {
             "sentence": sentence,
+            "plan": plan,
+            "tokens": seq,
             "words": resolved_words,
-            "missing": missing_tokens,
+            "sentence_indices": sent_indices,
+            "missing": sorted(set(missing_tokens)),
+            "skipped_function_words": skipped_tokens,
             "extracted_now": [],
             "reused_cached": sorted(set(resolved_words)),
         }
@@ -1159,13 +1224,68 @@ def ensure_sentence_words_ready(sentence, allow_fingerspell=True):
             return json.loads(json_part)
 
     # Fallback jika subprocess tidak tersedia: gunakan hanya kata yang sudah siap
-    ready_words = [w for w in resolved_words if is_word_ready(w)[0]]
-    still_missing = missing_tokens + [w for w in resolved_words if not is_word_ready(w)[0]]
+    kept = [t for t in seq if is_word_ready(t["word"])[0]]
+    still_missing = missing_tokens + [t["word"] for t in seq if not is_word_ready(t["word"])[0]]
+    plan["sequence"] = kept
     return {
         "sentence": sentence,
-        "words": ready_words,
+        "plan": plan,
+        "tokens": kept,
+        "words": [t["word"] for t in kept],
+        "sentence_indices": [t["sentence_index"] for t in kept],
         "missing": sorted(set(still_missing)),
+        "skipped_function_words": skipped_tokens,
         "extracted_now": [],
+    }
+
+
+def _evaluate_paragraph_rig_metrics(armature, full_quats, active_bones, frame_info, fps=PLAYBACK_FPS):
+    """Mengukur kehalusan transisi koartikulasi & jarak kontak bimanual langsung pada armature."""
+    def frame_ang_steps():
+        steps = []
+        for i in range(1, len(full_quats)):
+            vals = []
+            for b in active_bones:
+                qa = full_quats[i - 1][b]
+                qb = full_quats[i][b]
+                d = min(1.0, abs(qa.dot(qb)))
+                vals.append(math.degrees(2.0 * math.acos(d)))
+            steps.append(sum(vals) / len(vals) if vals else 0.0)
+        return steps
+
+    steps = frame_ang_steps()
+    intra_steps = [s for i, s in enumerate(steps)
+                   if frame_info[i]["type"] == "sign" and frame_info[i + 1]["type"] == "sign"]
+    trans_steps = [s for i, s in enumerate(steps)
+                   if frame_info[i]["type"] == "transition" or frame_info[i + 1]["type"] == "transition"]
+
+    intra_mean = sum(intra_steps) / len(intra_steps) if intra_steps else 0.0
+    trans_mean = sum(trans_steps) / len(trans_steps) if trans_steps else 0.0
+    ratio = (trans_mean / intra_mean) if intra_mean > 1e-6 else 1.0
+
+    # Evaluasi kontak dua tangan pada frame di mana sumber menandakan tangan berdekatan (weight >= 0.5)
+    contact_errors = []
+    contact_raw_gaps = []
+    for f_i, info in enumerate(frame_info):
+        c = info.get("contact")
+        if not c or c["weight"] < 0.5:
+            continue
+        for b in active_bones:
+            armature.pose.bones[b].rotation_quaternion = full_quats[f_i][b]
+        bpy.context.view_layer.update()
+        pL = get_avatar_hand_lm_pos(armature, "L", c["i"])
+        pR = get_avatar_hand_lm_pos(armature, "R", c["j"])
+        min_d = (pL - pR).length
+        contact_errors.append(min_d)
+        contact_raw_gaps.append(c["src_gap"])
+
+    return {
+        "intra_word_angular_step_deg": round(intra_mean, 4),
+        "transition_angular_step_deg": round(trans_mean, 4),
+        "coarticulation_step_ratio": round(ratio, 4),
+        "bimanual_contact_frames": len(contact_errors),
+        "bimanual_contact_mean_dist_m": round(sum(contact_errors) / len(contact_errors), 5) if contact_errors else None,
+        "bimanual_contact_hit_pct": round(100.0 * sum(1 for d in contact_errors if d <= 0.03) / len(contact_errors), 2) if contact_errors else None,
     }
 
 
@@ -1173,17 +1293,24 @@ def apply_sentence_animation(
     sentence,
     source=DEFAULT_SOURCE,
     transition_frames=DEFAULT_TRANSITION_FRAMES,
+    sentence_pause_frames=DEFAULT_SENTENCE_PAUSE_FRAMES,
     trim_idle=DEFAULT_TRIM_IDLE,
     allow_fingerspell=True,
 ):
     """
-    Menyambungkan kalimat bahasa Indonesia menjadi satu animasi utuh di Blender!
+    Menyambungkan kalimat/paragraf bahasa Indonesia menjadi satu animasi utuh di Blender,
+    lengkap dengan kalkulasi durasi realisasi & metrik koartikulasi/kontak.
     """
+    from signesia_duration import format_duration, load_duration_index, refresh_word_active_frames
+
     prep = ensure_sentence_words_ready(sentence, allow_fingerspell=allow_fingerspell)
-    words = prep.get("words", [])
+    seq_tokens = prep.get("tokens") or [
+        {"word": w, "sentence_index": 1} for w in prep.get("words", [])
+    ]
+    words = [t["word"] for t in seq_tokens]
     if not words:
         raise ValueError(
-            f"Tidak ada kata yang cocok di dataset untuk kalimat: '{sentence}'. "
+            f"Tidak ada kata yang cocok di dataset untuk teks: '{sentence}'. "
             f"Kata tidak ditemukan: {prep.get('missing', [])}"
         )
 
@@ -1193,52 +1320,88 @@ def apply_sentence_animation(
     )
 
     word_sequences = []
-    for w in words:
-        rows, true_rows = load_word_rows(w, source=source)
-        q_seq = compute_word_bone_quaternions(
-            armature,
-            rows,
-            true_rows,
-            source,
-            active_bones,
-            sh_w_av,
-            L1_arm,
-            L2_arm,
-            trim_idle=trim_idle,
-        )
-        word_sequences.append((w, q_seq))
+    word_cache_quats = {}
+    for t in seq_tokens:
+        w = t["word"]
+        s_idx = t.get("sentence_index", 1)
+        if w not in word_cache_quats:
+            rows, true_rows = load_word_rows(w, source=source)
+            c_log = []
+            q_seq = compute_word_bone_quaternions(
+                armature,
+                rows,
+                true_rows,
+                source,
+                active_bones,
+                sh_w_av,
+                L1_arm,
+                L2_arm,
+                trim_idle=trim_idle,
+                contact_log=c_log,
+            )
+            word_cache_quats[w] = (q_seq, c_log)
+        q_seq, c_log = word_cache_quats[w]
+        word_sequences.append((w, q_seq, s_idx, c_log))
 
-    full_quats, segments = stitch_sentence_quaternions(
-        word_sequences, active_bones, transition_frames=transition_frames
+    full_quats, segments, frame_info = stitch_sentence_quaternions(
+        word_sequences,
+        active_bones,
+        transition_frames=transition_frames,
+        sentence_pause_frames=sentence_pause_frames,
     )
+    rig_metrics = _evaluate_paragraph_rig_metrics(armature, full_quats, active_bones, frame_info)
     write_keyframes_and_finalize(armature, full_quats, active_bones, segments=segments)
+
+    total_frames = len(full_quats)
+    duration_s = total_frames / float(PLAYBACK_FPS)
+    duration_human = format_duration(duration_s)
+
+    # Refresh indeks durasi dari kata yang mungkin baru diekstrak
+    dur_idx = load_duration_index()
+    if dur_idx is not None:
+        refresh_word_active_frames(dur_idx, words)
 
     meta = {
         "sentence": sentence,
+        "num_sentences": prep.get("plan", {}).get("num_sentences", len(set(s["sentence_index"] for s in segments))),
         "words": words,
         "missing": prep.get("missing", []),
-        "total_frames": len(full_quats),
+        "skipped_function_words": prep.get("skipped_function_words", []),
+        "fps": PLAYBACK_FPS,
+        "total_frames": total_frames,
+        "duration_seconds": round(duration_s, 2),
+        "duration_human": duration_human,
         "transition_frames": transition_frames,
+        "sentence_pause_frames": sentence_pause_frames,
         "trim_idle": trim_idle,
         "segments": segments,
+        "rig_metrics": rig_metrics,
     }
     ACTIVE_SENTENCE_META.parent.mkdir(parents=True, exist_ok=True)
     ACTIVE_SENTENCE_META.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Simpan informasi kalimat di custom property scene agar terbaca di UI
+    # Simpan informasi kalimat/paragraf di custom property scene agar terbaca di UI
     scene = bpy.context.scene
     scene["signesia_last_segments"] = json.dumps(segments, ensure_ascii=False)
+    scene["signesia_duration_label"] = f"{duration_human} ({total_frames}f @ {PLAYBACK_FPS}fps)"
 
     print("=" * 72)
-    print("SIGNESIA SENTENCE-TO-AVATAR ANIMATION SELESAI")
+    print("SIGNESIA PARAGRAPH/SENTENCE-TO-AVATAR ANIMATION SELESAI")
     print("=" * 72)
-    print(f"Kalimat        : {sentence}")
+    print(f"Teks input     : {sentence}")
+    print(f"Jumlah Kalimat : {meta['num_sentences']} | Jumlah Isyarat: {len(words)}")
     print(f"Kata Diperagakan: {' -> '.join(words)}")
+    if meta["skipped_function_words"]:
+        print(f"Kata Fungsi (diabaikan BISINDO): {', '.join(meta['skipped_function_words'])}")
     if meta["missing"]:
-        print(f"Kata Dilewati  : {meta['missing']}")
+        print(f"Kata Tidak Ada : {meta['missing']}")
     for seg in segments:
-        print(f"  [{seg['index']}] {seg['word']:12s}: Frame {seg['start_frame']:3d} - {seg['end_frame']:3d} ({seg['num_frames']}f)")
-    print(f"Total Frame    : {len(full_quats)} frame (Transisi antar kata: {transition_frames}f)")
+        seg_s = seg["num_frames"] / float(PLAYBACK_FPS)
+        print(f"  [K{seg['sentence_index']}.{seg['index']}] {seg['word']:12s}: Frame {seg['start_frame']:3d}-{seg['end_frame']:3d} ({seg['num_frames']}f = {seg_s:.2f}s)")
+    print(f"Durasi Total   : {duration_human} ({total_frames} frame @ {PLAYBACK_FPS} fps)")
+    print(f"Koartikulasi   : step dalam kata={rig_metrics['intra_word_angular_step_deg']:.2f} deg/f | transisi={rig_metrics['transition_angular_step_deg']:.2f} deg/f (rasio={rig_metrics['coarticulation_step_ratio']:.2f})")
+    if rig_metrics["bimanual_contact_frames"]:
+        print(f"Kontak 2 Tangan: rata-rata={rig_metrics['bimanual_contact_mean_dist_m']*100:.2f} cm | akurasi sentuh<=3cm={rig_metrics['bimanual_contact_hit_pct']:.1f}%")
     print("=" * 72)
 
     return meta
@@ -1248,16 +1411,46 @@ def apply_sentence_animation(
 # BLENDER UI PANEL ("Signesia" di Sidebar 3D Viewport - tekan tombol N)
 # ==============================================================================
 
+class SIGNESIA_OT_EstimateDuration(bpy.types.Operator):
+    bl_idname = "signesia.estimate_duration"
+    bl_label = "Cek Estimasi Durasi"
+    bl_description = "Hitung estimasi durasi peragaan teks/paragraf dari dataset sebelum render"
+
+    def execute(self, context):
+        scene = context.scene
+        text = scene.signesia_sentence.strip()
+        if not text:
+            self.report({"WARNING"}, "Ketik kalimat/paragraf terlebih dahulu.")
+            return {"CANCELLED"}
+        from sentence_word_extractor import resolve_text_plan, build_vocabulary_index
+        from signesia_duration import estimate_plan_duration, format_estimate_notice
+
+        vocab = set(build_vocabulary_index(save=False)["all_words"])
+        plan = resolve_text_plan(text, allow_fingerspelling=scene.signesia_allow_fingerspell, vocab_set=vocab)
+        est = estimate_plan_duration(
+            plan,
+            transition_frames=scene.signesia_transition_frames,
+            sentence_pause_frames=scene.signesia_pause_frames,
+            trim_idle=scene.signesia_trim_idle,
+        )
+        scene["signesia_duration_label"] = (
+            f"Estimasi: {est['total_human']} ({est['total_frames']}f @ {est['fps']}fps, {est['num_signs']} isyarat)"
+        )
+        scene.signesia_status = format_estimate_notice(est)[:120]
+        self.report({"INFO"}, format_estimate_notice(est))
+        return {"FINISHED"}
+
+
 class SIGNESIA_OT_RunSentence(bpy.types.Operator):
     bl_idname = "signesia.run_sentence"
-    bl_label = "Peragakan Kalimat"
-    bl_description = "Ketik kalimat lalu gabungkan kata dari dataset menjadi animasi avatar 3D di Blender"
+    bl_label = "Peragakan Kalimat / Paragraf"
+    bl_description = "Ketik kalimat atau paragraf lalu gabungkan kata dari dataset menjadi animasi avatar 3D di Blender"
 
     def execute(self, context):
         scene = context.scene
         sentence = scene.signesia_sentence.strip()
         if not sentence:
-            self.report({"WARNING"}, "Ketik kalimat terlebih dahulu.")
+            self.report({"WARNING"}, "Ketik kalimat atau paragraf terlebih dahulu.")
             return {"CANCELLED"}
 
         try:
@@ -1265,15 +1458,16 @@ class SIGNESIA_OT_RunSentence(bpy.types.Operator):
                 sentence=sentence,
                 source=DEFAULT_SOURCE,
                 transition_frames=scene.signesia_transition_frames,
+                sentence_pause_frames=scene.signesia_pause_frames,
                 trim_idle=scene.signesia_trim_idle,
                 allow_fingerspell=scene.signesia_allow_fingerspell,
             )
             scene.signesia_status = (
-                f"OK: {' -> '.join(meta['words'])} ({meta['total_frames']} frame)"
+                f"OK: {meta['duration_human']} | {len(meta['words'])} isyarat ({meta['total_frames']}f)"
             )
             if not context.screen.is_animation_playing:
                 bpy.ops.screen.animation_play()
-            self.report({"INFO"}, f"Animasi kalimat siap ({meta['total_frames']} frame).")
+            self.report({"INFO"}, f"Animasi siap: {meta['duration_human']} ({meta['total_frames']} frame).")
             return {"FINISHED"}
         except Exception as exc:
             scene.signesia_status = f"Error: {exc}"
@@ -1292,7 +1486,7 @@ class SIGNESIA_OT_SetPresetSentence(bpy.types.Operator):
 
 
 class SIGNESIA_PT_SentencePanel(bpy.types.Panel):
-    bl_label = "Signesia Kalimat -> Avatar"
+    bl_label = "Signesia Paragraf -> Avatar"
     bl_idname = "SIGNESIA_PT_SentencePanel"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
@@ -1303,17 +1497,26 @@ class SIGNESIA_PT_SentencePanel(bpy.types.Panel):
         scene = context.scene
 
         box = layout.box()
-        box.label(text="Input Kalimat Bahasa Isyarat:", icon="TEXT")
+        box.label(text="Input Kalimat / Paragraf:", icon="TEXT")
         box.prop(scene, "signesia_sentence", text="")
 
         col = box.column(align=True)
         col.prop(scene, "signesia_transition_frames")
+        col.prop(scene, "signesia_pause_frames")
         col.prop(scene, "signesia_trim_idle")
         col.prop(scene, "signesia_allow_fingerspell")
 
+        row_btn = box.row(align=True)
+        row_btn.operator("signesia.estimate_duration", text="Cek Durasi", icon="TIME")
+
         row = box.row(align=True)
         row.scale_y = 1.4
-        row.operator("signesia.run_sentence", text="Peragakan Kalimat (Play)", icon="PLAY")
+        row.operator("signesia.run_sentence", text="Peragakan Teks (Play)", icon="PLAY")
+
+        dur_lbl = scene.get("signesia_duration_label")
+        if dur_lbl:
+            dur_box = layout.box()
+            dur_box.label(text=dur_lbl, icon="PREVIEW_RANGE")
 
         if scene.signesia_status:
             status_box = layout.box()
@@ -1325,26 +1528,29 @@ class SIGNESIA_PT_SentencePanel(bpy.types.Panel):
             try:
                 segs = json.loads(raw_seg)
                 seg_box = layout.box()
-                seg_box.label(text="Urutan Kata di Timeline:", icon="TIME")
-                for s in segs[:8]:
+                seg_box.label(text=f"Urutan Isyarat ({len(segs)}):", icon="TIME")
+                for s in segs[:10]:
                     seg_box.label(
-                        text=f"{s['index']}. {s['word'].upper()} (F{s['start_frame']}-{s['end_frame']})"
+                        text=f"K{s.get('sentence_index', 1)}.{s['index']} {s['word'].upper()} (F{s['start_frame']}-{s['end_frame']})"
                     )
+                if len(segs) > 10:
+                    seg_box.label(text=f"... +{len(segs) - 10} isyarat lainnya")
             except Exception:
                 pass
 
         preset_box = layout.box()
-        preset_box.label(text="Contoh Kalimat Cepat:", icon="PRESET")
+        preset_box.label(text="Contoh Kalimat & Paragraf:", icon="PRESET")
         for sample in (
             "saya mau belajar sekarang",
-            "anda bagaimana sekarang",
+            "Aku sudah paham materi hari ini. Besok kita diskusi bersama teman.",
             "abjad adab adaptasi",
         ):
-            op = preset_box.operator("signesia.set_preset_sentence", text=sample)
+            op = preset_box.operator("signesia.set_preset_sentence", text=sample[:36])
             op.preset_text = sample
 
 
 _CLASSES = (
+    SIGNESIA_OT_EstimateDuration,
     SIGNESIA_OT_RunSentence,
     SIGNESIA_OT_SetPresetSentence,
     SIGNESIA_PT_SentencePanel,
@@ -1353,8 +1559,8 @@ _CLASSES = (
 
 def register_ui():
     bpy.types.Scene.signesia_sentence = bpy.props.StringProperty(
-        name="Kalimat",
-        description="Masukkan kalimat bahasa Indonesia untuk diperagakan avatar",
+        name="Kalimat/Paragraf",
+        description="Masukkan kalimat atau paragraf bahasa Indonesia untuk diperagakan avatar",
         default=DEFAULT_SENTENCE,
     )
     bpy.types.Scene.signesia_transition_frames = bpy.props.IntProperty(
@@ -1363,6 +1569,13 @@ def register_ui():
         default=DEFAULT_TRANSITION_FRAMES,
         min=0,
         max=24,
+    )
+    bpy.types.Scene.signesia_pause_frames = bpy.props.IntProperty(
+        name="Jeda Kalimat (Frame)",
+        description="Frame jeda antar kalimat pada paragraf (saat tanda titik)",
+        default=DEFAULT_SENTENCE_PAUSE_FRAMES,
+        min=0,
+        max=45,
     )
     bpy.types.Scene.signesia_trim_idle = bpy.props.BoolProperty(
         name="Pangkas Jeda Diam",
@@ -1408,6 +1621,70 @@ def embed_script_into_blend():
                         space.show_syntax_highlight = True
 
 
+def evaluate_bimanual_contact_words(videos=("a", "abjad", "acak", "adab", "adaptasi"), source=DEFAULT_SOURCE):
+    """
+    Mengukur jarak sentuh antar dua tangan langsung pada Armature Blender untuk
+    Before Contact Solver (2-Bone IK saja) vs After (2-Bone IK + Closed-Loop Contact Solver).
+    """
+    eval_dir = ROOT / "research" / "motion_mapping" / "avatar_evaluation"
+    eval_dir.mkdir(parents=True, exist_ok=True)
+    armature, _, active_bones, sh_w_av, L1_arm, L2_arm = prepare_armature_for_baking("Signesia_Contact_Eval")
+
+    rows_out = []
+    for vid in videos:
+        rows, true_rows = load_word_rows(vid, source=source)
+        for stage, flag in (("Before_ContactSolver", False), ("After_ContactSolver", True)):
+            c_log = []
+            q_seq = compute_word_bone_quaternions(
+                armature, rows, true_rows, source, active_bones,
+                sh_w_av, L1_arm, L2_arm, trim_idle=False,
+                contact_log=c_log, use_contact_solver=flag,
+            )
+            dists_contact, dists_all = [], []
+            for f_i, c in enumerate(c_log):
+                if not c:
+                    continue
+                for b in active_bones:
+                    armature.pose.bones[b].rotation_quaternion = q_seq[f_i][b]
+                bpy.context.view_layer.update()
+                # Hitung jarak 3D minimum antar landmark kedua tangan di armature Blender
+                ptsL = [get_avatar_hand_lm_pos(armature, "L", idx) for idx in range(21)]
+                ptsR = [get_avatar_hand_lm_pos(armature, "R", idx) for idx in range(21)]
+                d_min = min((a - b).length for a in ptsL for b in ptsR)
+                dists_all.append(d_min)
+                if c["weight"] >= 0.5:
+                    dists_contact.append(d_min)
+
+            if dists_contact:
+                mean_cm = 100.0 * sum(dists_contact) / len(dists_contact)
+                min_cm = 100.0 * min(dists_contact)
+                hit_pct = 100.0 * sum(1 for d in dists_contact if d <= 0.03) / len(dists_contact)
+            else:
+                mean_cm, min_cm, hit_pct = None, None, None
+            rows_out.append({
+                "video": vid,
+                "stage": stage,
+                "bimanual_active_frames": len(dists_all),
+                "contact_target_frames": len(dists_contact),
+                "mean_contact_dist_cm": round(mean_cm, 3) if mean_cm is not None else "",
+                "min_contact_dist_cm": round(min_cm, 3) if min_cm is not None else "",
+                "contact_hit_le_3cm_pct": round(hit_pct, 2) if hit_pct is not None else "",
+            })
+
+    out_csv = eval_dir / "bimanual_contact_comparison.csv"
+    with out_csv.open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows_out[0].keys()))
+        w.writeheader()
+        w.writerows(rows_out)
+    bpy.ops.object.mode_set(mode="OBJECT")
+    print(f"[BIMANUAL] Evaluasi kontak 2 tangan disimpan -> {out_csv}")
+    for r in rows_out:
+        if r["contact_target_frames"]:
+            print(f"  {r['video']:10s} | {r['stage']:20s} | target={r['contact_target_frames']:2d}f | "
+                  f"mean={r['mean_contact_dist_cm']} cm | min={r['min_contact_dist_cm']} cm | "
+                  f"hit<=3cm={r['contact_hit_le_3cm_pct']}%")
+
+
 def main():
     args = parse_cli_args()
     register_ui()
@@ -1415,17 +1692,22 @@ def main():
     if args["embed_script"]:
         embed_script_into_blend()
 
+    if args["eval_bimanual"]:
+        evaluate_bimanual_contact_words(source=args["source"])
+        return
+
     if args["sentence"]:
         meta = apply_sentence_animation(
             sentence=args["sentence"],
             source=args["source"],
             transition_frames=args["transition_frames"],
+            sentence_pause_frames=args["sentence_pause_frames"],
             trim_idle=args["trim_idle"],
             allow_fingerspell=args["allow_fingerspell"],
         )
         bpy.context.scene.signesia_sentence = args["sentence"]
         bpy.context.scene.signesia_status = (
-            f"OK: {' -> '.join(meta['words'])} ({meta['total_frames']} frame)"
+            f"OK: {meta['duration_human']} | {len(meta['words'])} isyarat ({meta['total_frames']}f)"
         )
         if args["save_copy"]:
             ANIM_OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -1446,11 +1728,12 @@ def main():
             sentence=bpy.context.scene.signesia_sentence or DEFAULT_SENTENCE,
             source=args["source"],
             transition_frames=bpy.context.scene.signesia_transition_frames,
+            sentence_pause_frames=bpy.context.scene.signesia_pause_frames,
             trim_idle=bpy.context.scene.signesia_trim_idle,
             allow_fingerspell=bpy.context.scene.signesia_allow_fingerspell,
         )
         bpy.context.scene.signesia_status = (
-            f"OK: {' -> '.join(meta['words'])} ({meta['total_frames']} frame)"
+            f"OK: {meta['duration_human']} | {len(meta['words'])} isyarat ({meta['total_frames']}f)"
         )
         return
 

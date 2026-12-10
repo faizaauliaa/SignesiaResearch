@@ -1,0 +1,8277 @@
+{
+ "playback_fps": 30,
+ "num_words": 1033,
+ "num_calibrated_words": 8,
+ "active_ratio_median": 1.0,
+ "active_ratio_min": 1.0,
+ "active_ratio_max": 1.0,
+ "raw_duration_mean_s": 2.6261,
+ "raw_duration_median_s": 2.5667,
+ "raw_duration_total_s": 2712.79,
+ "words": {
+  "a": {
+   "fps": 30.0,
+   "raw_frames": 35,
+   "raw_duration_s": 1.1667,
+   "raw_frames_30fps": 35,
+   "active_frames": 35,
+   "active_source": "a_ground_truth_upper_body_frames.csv"
+  },
+  "abjad": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": 78,
+   "active_source": "abjad_ground_truth_upper_body_frames.csv"
+  },
+  "acak": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": 47,
+   "active_source": "acak_ground_truth_upper_body_frames.csv"
+  },
+  "adab": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": 84,
+   "active_source": "adab_ground_truth_upper_body_frames.csv"
+  },
+  "adaptasi": {
+   "fps": 30.0,
+   "raw_frames": 121,
+   "raw_duration_s": 4.0333,
+   "raw_frames_30fps": 121,
+   "active_frames": 121,
+   "active_source": "adaptasi_ground_truth_upper_body_frames.csv"
+  },
+  "adat": {
+   "fps": 30.0,
+   "raw_frames": 48,
+   "raw_duration_s": 1.6,
+   "raw_frames_30fps": 48,
+   "active_frames": null,
+   "active_source": null
+  },
+  "adik": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "adil": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "administrasi": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "agama": {
+   "fps": 30.0,
+   "raw_frames": 115,
+   "raw_duration_s": 3.8333,
+   "raw_frames_30fps": 115,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ahli": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "air": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ajak": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ajar": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akademi": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akademik": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akal": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akhir": {
+   "fps": 30.0,
+   "raw_frames": 127,
+   "raw_duration_s": 4.2333,
+   "raw_frames_30fps": 127,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akhlak": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akibat": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "akses": {
+   "fps": 30.0,
+   "raw_frames": 134,
+   "raw_duration_s": 4.4667,
+   "raw_frames_30fps": 134,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aksesibilitas": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aktif": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alamat": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alami": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alasan": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alergi": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alih": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "alternatif": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aman": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "amplop": {
+   "fps": 30.0,
+   "raw_frames": 106,
+   "raw_duration_s": 3.5333,
+   "raw_frames_30fps": 106,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ampun": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "anak": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "analisa": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ancam": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "anda": {
+   "fps": 30.0,
+   "raw_frames": 32,
+   "raw_duration_s": 1.0667,
+   "raw_frames_30fps": 32,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aneh": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "anggap": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "anggota": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "angka": {
+   "fps": 30.0,
+   "raw_frames": 125,
+   "raw_duration_s": 4.1667,
+   "raw_frames_30fps": 125,
+   "active_frames": null,
+   "active_source": null
+  },
+  "angkat": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "antar": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "antri": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "apa": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "api": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aplikasi": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "arah": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "arsip": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "arti": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "asik": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "asin": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "asisten": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "asli": {
+   "fps": 30.0,
+   "raw_frames": 108,
+   "raw_duration_s": 3.6,
+   "raw_frames_30fps": 108,
+   "active_frames": null,
+   "active_source": null
+  },
+  "atap": {
+   "fps": 30.0,
+   "raw_frames": 36,
+   "raw_duration_s": 1.2,
+   "raw_frames_30fps": 36,
+   "active_frames": null,
+   "active_source": null
+  },
+  "atau": {
+   "fps": 30.0,
+   "raw_frames": 136,
+   "raw_duration_s": 4.5333,
+   "raw_frames_30fps": 136,
+   "active_frames": null,
+   "active_source": null
+  },
+  "atur": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aturan": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "aula": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "awal": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "awet": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ayam": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "b": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bab": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "baca": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "badan": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bagaimana": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bagi": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bagus": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bahagia": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bahas": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bahasa": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bahaya": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "baik": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "baju": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bakar": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "balas": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bandara": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "banding": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bangkit": {
+   "fps": 30.0,
+   "raw_frames": 144,
+   "raw_duration_s": 4.8,
+   "raw_frames_30fps": 144,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bangkrut": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bangun": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "banjir": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bank": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "banting": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bantu": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bapak": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "barang": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "barat": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "baris": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "batal": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "batas": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "batuk": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bau": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bawa": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bawel": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bayangan": {
+   "fps": 30.0,
+   "raw_frames": 41,
+   "raw_duration_s": 1.3667,
+   "raw_frames_30fps": 41,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bayi": {
+   "fps": 30.0,
+   "raw_frames": 119,
+   "raw_duration_s": 3.9667,
+   "raw_frames_30fps": 119,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bebas": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "beda": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "begadang": {
+   "fps": 30.0,
+   "raw_frames": 48,
+   "raw_duration_s": 1.6,
+   "raw_frames_30fps": 48,
+   "active_frames": null,
+   "active_source": null
+  },
+  "belajar": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": 84,
+   "active_source": "belajar_upper_body_frames.csv"
+  },
+  "belakang": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "belanja": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "beli": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "belok": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "belum": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "benar": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "benci": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bendahara": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bendera": {
+   "fps": 30.0,
+   "raw_frames": 128,
+   "raw_duration_s": 4.2667,
+   "raw_frames_30fps": 128,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bengkak": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bentuk": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berangkat": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berani": {
+   "fps": 30.0,
+   "raw_frames": 130,
+   "raw_duration_s": 4.3333,
+   "raw_frames_30fps": 130,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berapa": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berat": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "beres": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berisik": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "beritahu": {
+   "fps": 30.0,
+   "raw_frames": 37,
+   "raw_duration_s": 1.2333,
+   "raw_frames_30fps": 37,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berkembang": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "berlebihan": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bersih": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "besar": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "besok": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "biasa": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bicara": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bidang": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bijak": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bilang": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bimbang": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bingung": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bisnis": {
+   "fps": 30.0,
+   "raw_frames": 40,
+   "raw_duration_s": 1.3333,
+   "raw_frames_30fps": 40,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bisu": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bocor": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bodoh": {
+   "fps": 30.0,
+   "raw_frames": 144,
+   "raw_duration_s": 4.8,
+   "raw_frames_30fps": 144,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bohong": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bolos": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bom": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bonceng": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bongkar": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "boros": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bosan": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "botol": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "brawijaya": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "buah": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "buang": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "budaya": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "budha": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "buka": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bukan": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bukti": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bulan": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bumi": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bunga": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bungkus": {
+   "fps": 30.0,
+   "raw_frames": 48,
+   "raw_duration_s": 1.6,
+   "raw_frames_30fps": 48,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bunuh": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bunyi": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "bupati": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "burung": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "buta": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "butuh": {
+   "fps": 30.0,
+   "raw_frames": 111,
+   "raw_duration_s": 3.7,
+   "raw_frames_30fps": 111,
+   "active_frames": null,
+   "active_source": null
+  },
+  "c": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cabang": {
+   "fps": 30.0,
+   "raw_frames": 111,
+   "raw_duration_s": 3.7,
+   "raw_frames_30fps": 111,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cabut": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cahaya": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "campur": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "canda": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cantik": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "capai": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "capek": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cari": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "catat": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cegah": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cek": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "celana": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cemas": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cemberut": {
+   "fps": 30.0,
+   "raw_frames": 119,
+   "raw_duration_s": 3.9667,
+   "raw_frames_30fps": 119,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cepat": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cerita": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ceroboh": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cetak": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cinta": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cocok": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "coding": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "contoh": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cuek": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cukup": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "cuma": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "curang": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "curiga": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "d": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "daerah": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "daftar": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dalam": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "damai": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dampak": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "danau": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "darah": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "daripada": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "darurat": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dasar": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "data": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "datang": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dataset": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "daun": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "debat": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "delapan": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "demi": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "demo": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dendam": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dengan": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dengar": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "depan": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "desa": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "detik": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dewasa": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dialog": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "diam": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dimana": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dinding": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dingin": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "disabilitas": {
+   "fps": 30.0,
+   "raw_frames": 111,
+   "raw_duration_s": 3.7,
+   "raw_frames_30fps": 111,
+   "active_frames": null,
+   "active_source": null
+  },
+  "disiplin": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "diskriminasi": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "diskusi": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "displin": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dokter": {
+   "fps": 30.0,
+   "raw_frames": 36,
+   "raw_duration_s": 1.2,
+   "raw_frames_30fps": 36,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dokumen": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "donor": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dorong": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dosen": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dosis": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dua": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dukung": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dunia": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "dusta": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "duta": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "e": {
+   "fps": 30.0,
+   "raw_frames": 39,
+   "raw_duration_s": 1.3,
+   "raw_frames_30fps": 39,
+   "active_frames": null,
+   "active_source": null
+  },
+  "edit": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "edukasi": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "efektif": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "egois": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ejek": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ekonomi": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "elastis": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "emosi": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "empat": {
+   "fps": 30.0,
+   "raw_frames": 33,
+   "raw_duration_s": 1.1,
+   "raw_frames_30fps": 33,
+   "active_frames": null,
+   "active_source": null
+  },
+  "enam": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "energi": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "entah": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "erat": {
+   "fps": 30.0,
+   "raw_frames": 129,
+   "raw_duration_s": 4.3,
+   "raw_frames_30fps": 129,
+   "active_frames": null,
+   "active_source": null
+  },
+  "error": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "esai": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "etika": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "evaluasi": {
+   "fps": 30.0,
+   "raw_frames": 136,
+   "raw_duration_s": 4.5333,
+   "raw_frames_30fps": 136,
+   "active_frames": null,
+   "active_source": null
+  },
+  "f": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fakta": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "faktor": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fakultas": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fasilitas": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "film": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "firasat": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fisik": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fitnah": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fokus": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "formal": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "forum": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "foto": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "fungsi": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "g": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gabung": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gagal": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gaji": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gambar": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ganggu": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ganti": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gara": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gatal": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gawat": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gedung": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gelap": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gelas": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "geli": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gempa": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gemuk": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gendong": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "generasi": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gerak": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gestur": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "getar": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gigi": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gila": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "goda": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gores": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gosip": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "grup": {
+   "fps": 30.0,
+   "raw_frames": 108,
+   "raw_duration_s": 3.6,
+   "raw_frames_30fps": 108,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gubernur": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gulung": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gunting": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "gunung": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "guru": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "h": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "habis": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hadap": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hadir": {
+   "fps": 30.0,
+   "raw_frames": 108,
+   "raw_duration_s": 3.6,
+   "raw_frames_30fps": 108,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hak": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "halal": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "halaman": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "halus": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hampir": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hancur": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hangat": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "haram": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "harap": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "harga": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hari": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "harum": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hasil": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hati": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "haus": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hebat": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hemat": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "henti": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hewan": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hidung": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hidup": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hina": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hindar": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hindu": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hitung": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hobi": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hormat": {
+   "fps": 30.0,
+   "raw_frames": 124,
+   "raw_duration_s": 4.1333,
+   "raw_frames_30fps": 124,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hp": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hubungan": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hujan": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hukum": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "hutan": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "i": {
+   "fps": 30.0,
+   "raw_frames": 39,
+   "raw_duration_s": 1.3,
+   "raw_frames_30fps": 39,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ibadah": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ibu": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ide": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "identitas": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ijazah": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ikan": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ikat": {
+   "fps": 30.0,
+   "raw_frames": 115,
+   "raw_duration_s": 3.8333,
+   "raw_frames_30fps": 115,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ikhlas": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ikut": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ilmu": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ilusi": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "impian": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "informasi": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ingat": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ingin": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ingkar": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "inisiatif": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "inklusi": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "inovasi": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "inspirasi": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "instropeksi": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "interaksi": {
+   "fps": 30.0,
+   "raw_frames": 133,
+   "raw_duration_s": 4.4333,
+   "raw_frames_30fps": 133,
+   "active_frames": null,
+   "active_source": null
+  },
+  "internasional": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "internet": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "inti": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "investasi": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "iri": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "isi": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "islam": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "istimewa": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "istirahat": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "istri": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "izin": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "j": {
+   "fps": 30.0,
+   "raw_frames": 39,
+   "raw_duration_s": 1.3,
+   "raw_frames_30fps": 39,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jabatan": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jadi": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jadwal": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jahat": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jalan": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jam": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jangan": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "janji": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jarak": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jarang": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jatuh": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jawab": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jeda": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jelas": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jelek": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jembatan": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jempol": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jemput": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jemur": {
+   "fps": 30.0,
+   "raw_frames": 40,
+   "raw_duration_s": 1.3333,
+   "raw_frames_30fps": 40,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jendela": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jerawat": {
+   "fps": 30.0,
+   "raw_frames": 27,
+   "raw_duration_s": 0.9,
+   "raw_frames_30fps": 27,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jiwa": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jongkok": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jual": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "juara": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jujur": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jumpa": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "jurnal": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "k": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kabar": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kabel": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kabupaten": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kabur": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kacau": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kadang": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kaget": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kajian": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kakak": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kaki": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kalah": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kalender": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kalimat": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kamar": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kampung": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kanan": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kantor": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kantuk": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kapan": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "karakter": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "karakteristik": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "karyawan": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kasar": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kasih": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kasus": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kata": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kategori": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "katolik": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kaya": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kecil": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kecuali": {
+   "fps": 30.0,
+   "raw_frames": 128,
+   "raw_duration_s": 4.2667,
+   "raw_frames_30fps": 128,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kedokteran": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kegaiatan": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kejar": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kelas": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keliling": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kelompok": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keluar": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keluarga": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kemampuan": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kemarin": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kembar": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kemudian": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kenal": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kenapa": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kendaraan": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kenyang": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kepala": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kepemimpinan": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keputusan": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keren": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kereta": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keringat": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kerja": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kerjasama": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kertas": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kesehatan": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kesetaraan": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kesimpulan": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketawa": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketemu": {
+   "fps": 50.0,
+   "raw_frames": 456,
+   "raw_duration_s": 9.12,
+   "raw_frames_30fps": 274,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketiak": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketik": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketua": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ketuk": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "keuangan": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "khawatir": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "khusus": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kipas": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kira": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kiri": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kirim": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kita": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kitab": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kognitif": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "komen": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kompas": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "komputer": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "komunikasi": {
+   "fps": 30.0,
+   "raw_frames": 144,
+   "raw_duration_s": 4.8,
+   "raw_frames_30fps": 144,
+   "active_frames": null,
+   "active_source": null
+  },
+  "komunitas": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "konghucu": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "konsentrasi": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "konsep": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "konsumsi": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kontrol": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "koordinasi": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kopi": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "korban": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "koreksi": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "korupsi": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kosong": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kota": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kotak": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kotor": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kreatif": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kristen": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kritik": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kualitas": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuasa": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuat": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kucing": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuda": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuku": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuliah": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kulit": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kumis": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kumpul": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kunci": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kuno": {
+   "fps": 30.0,
+   "raw_frames": 41,
+   "raw_duration_s": 1.3667,
+   "raw_frames_30fps": 41,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kurang": {
+   "fps": 30.0,
+   "raw_frames": 113,
+   "raw_duration_s": 3.7667,
+   "raw_frames_30fps": 113,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kurikulum": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kursi": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "kurus": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "l": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "laci": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lagu": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lahir": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lain": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "laki": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "laku": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lalai": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lambat": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lampu": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lamun": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lancar": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "langkah": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "langsung": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lapar": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lapor": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "laporan": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "laptop": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lari": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "latihan": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "latin": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lawan": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "layan": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lebar": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ledak": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "leher": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lelah": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lemah": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lemari": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lembaga": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lembut": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lengkap": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lepas": {
+   "fps": 30.0,
+   "raw_frames": 116,
+   "raw_duration_s": 3.8667,
+   "raw_frames_30fps": 116,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lewat": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "libat": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "libur": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "licin": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lidah": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lihat": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lima": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lingkaran": {
+   "fps": 30.0,
+   "raw_frames": 39,
+   "raw_duration_s": 1.3,
+   "raw_frames_30fps": 39,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lingkungan": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lipat": {
+   "fps": 30.0,
+   "raw_frames": 37,
+   "raw_duration_s": 1.2333,
+   "raw_frames_30fps": 37,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lirik": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lisan": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "listrik": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "liur": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "logika": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lokasi": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lomba": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lompat": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "longsor": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "luar": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "luas": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lubang": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lucu": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "luka": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lulus": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lumayan": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lunas": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lupa": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lurus": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lusa": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "lutut": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "m": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maaf": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "magang": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mahal": {
+   "fps": 30.0,
+   "raw_frames": 121,
+   "raw_duration_s": 4.0333,
+   "raw_frames_30fps": 121,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mahasiswa": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maju": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "makalah": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maklum": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maksimal": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maksud": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "malah": {
+   "fps": 30.0,
+   "raw_frames": 40,
+   "raw_duration_s": 1.3333,
+   "raw_frames_30fps": 40,
+   "active_frames": null,
+   "active_source": null
+  },
+  "malas": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "maling": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "malu": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mampu": {
+   "fps": 30.0,
+   "raw_frames": 39,
+   "raw_duration_s": 1.3,
+   "raw_frames_30fps": 39,
+   "active_frames": null,
+   "active_source": null
+  },
+  "manajer": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mandiri": {
+   "fps": 30.0,
+   "raw_frames": 153,
+   "raw_duration_s": 5.1,
+   "raw_frames_30fps": 153,
+   "active_frames": null,
+   "active_source": null
+  },
+  "manfaat": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "manis": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "manusia": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "marah": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "masak": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "masuk": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "masyarakat": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "matahari": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "materi": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mati": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mau": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": 80,
+   "active_source": "mau_upper_body_frames.csv"
+  },
+  "meja": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "memang": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "menang": {
+   "fps": 30.0,
+   "raw_frames": 38,
+   "raw_duration_s": 1.2667,
+   "raw_frames_30fps": 38,
+   "active_frames": null,
+   "active_source": null
+  },
+  "menit": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mental": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "menteri": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "menu": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "merdeka": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mereka": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "metode": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mewah": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "milik": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "minat": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "minimal": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "minta": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mirip": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "misal": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "miskin": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mobil": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "modal": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "modern": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mohon": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "molor": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "motivasi": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "motor": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "muda": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mudah": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "muka": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mulia": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mulut": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "munafik": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "muncul": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "mundur": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "murah": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "museum": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "musuh": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "n": {
+   "fps": 30.0,
+   "raw_frames": 36,
+   "raw_duration_s": 1.2,
+   "raw_frames_30fps": 36,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nafsu": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "naik": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nakal": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "napas": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nasib": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nasihat": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nasional": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "negara": {
+   "fps": 30.0,
+   "raw_frames": 110,
+   "raw_duration_s": 3.6667,
+   "raw_frames_30fps": 110,
+   "active_frames": null,
+   "active_source": null
+  },
+  "negatif": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "netral": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nganggur": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ngawur": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "niat": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nikmat": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nilai": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nol": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nomor": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "normal": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nyaman": {
+   "fps": 30.0,
+   "raw_frames": 113,
+   "raw_duration_s": 3.7667,
+   "raw_frames_30fps": 113,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nyata": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "nyawa": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "o": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "obat": {
+   "fps": 30.0,
+   "raw_frames": 114,
+   "raw_duration_s": 3.8,
+   "raw_frames_30fps": 114,
+   "active_frames": null,
+   "active_source": null
+  },
+  "olahraga": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "operasi": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "optimis": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "organisasi": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "otomatis": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "p": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pacar": {
+   "fps": 30.0,
+   "raw_frames": 161,
+   "raw_duration_s": 5.3667,
+   "raw_frames_30fps": 161,
+   "active_frames": null,
+   "active_source": null
+  },
+  "padahal": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "paham": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pahit": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pahlawan": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "paksa": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "paling": {
+   "fps": 30.0,
+   "raw_frames": 34,
+   "raw_duration_s": 1.1333,
+   "raw_frames_30fps": 34,
+   "active_frames": null,
+   "active_source": null
+  },
+  "palsu": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pamit": {
+   "fps": 30.0,
+   "raw_frames": 27,
+   "raw_duration_s": 0.9,
+   "raw_frames_30fps": 27,
+   "active_frames": null,
+   "active_source": null
+  },
+  "panas": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "panggil": {
+   "fps": 30.0,
+   "raw_frames": 134,
+   "raw_duration_s": 4.4667,
+   "raw_frames_30fps": 134,
+   "active_frames": null,
+   "active_source": null
+  },
+  "panik": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "panjang": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pantai": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pantas": {
+   "fps": 30.0,
+   "raw_frames": 46,
+   "raw_duration_s": 1.5333,
+   "raw_frames_30fps": 46,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pantau": {
+   "fps": 30.0,
+   "raw_frames": 128,
+   "raw_duration_s": 4.2667,
+   "raw_frames_30fps": 128,
+   "active_frames": null,
+   "active_source": null
+  },
+  "paragraf": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "parah": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "parkir": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pasar": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pasif": {
+   "fps": 30.0,
+   "raw_frames": 121,
+   "raw_duration_s": 4.0333,
+   "raw_frames_30fps": 121,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pecah": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pedas": {
+   "fps": 30.0,
+   "raw_frames": 33,
+   "raw_duration_s": 1.1,
+   "raw_frames_30fps": 33,
+   "active_frames": null,
+   "active_source": null
+  },
+  "peduli": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pegang": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pejam": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "peka": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pelaku": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pelan": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pelit": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pembimbing": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pendapat": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pendek": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pendidikan": {
+   "fps": 30.0,
+   "raw_frames": 115,
+   "raw_duration_s": 3.8333,
+   "raw_frames_30fps": 115,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penelitian": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pengalaman": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penggaris": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penghapus": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pengurus": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penjara": {
+   "fps": 30.0,
+   "raw_frames": 124,
+   "raw_duration_s": 4.1333,
+   "raw_frames_30fps": 124,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pensil": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pensiun": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penting": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "penuh": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perasaan": {
+   "fps": 30.0,
+   "raw_frames": 128,
+   "raw_duration_s": 4.2667,
+   "raw_frames_30fps": 128,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perbaiki": {
+   "fps": 30.0,
+   "raw_frames": 106,
+   "raw_duration_s": 3.5333,
+   "raw_frames_30fps": 106,
+   "active_frames": null,
+   "active_source": null
+  },
+  "percakapan": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "percaya": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perempuan": {
+   "fps": 30.0,
+   "raw_frames": 144,
+   "raw_duration_s": 4.8,
+   "raw_frames_30fps": 144,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pergi": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perhatian": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perintah": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perlu": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "permisi": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perpustakaan": {
+   "fps": 30.0,
+   "raw_frames": 48,
+   "raw_duration_s": 1.6,
+   "raw_frames_30fps": 48,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perspektif": {
+   "fps": 30.0,
+   "raw_frames": 143,
+   "raw_duration_s": 4.7667,
+   "raw_frames_30fps": 143,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pertanian": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perusahaan": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "perut": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pesan": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pesawat": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pikir": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pilih": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pindah": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pinjam": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pintar": {
+   "fps": 30.0,
+   "raw_frames": 123,
+   "raw_duration_s": 4.1,
+   "raw_frames_30fps": 123,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pintu": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pisah": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pisau": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pohon": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "polisi": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "politik": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "populer": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "positif": {
+   "fps": 30.0,
+   "raw_frames": 113,
+   "raw_duration_s": 3.7667,
+   "raw_frames_30fps": 113,
+   "active_frames": null,
+   "active_source": null
+  },
+  "poster": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "potong": {
+   "fps": 30.0,
+   "raw_frames": 127,
+   "raw_duration_s": 4.2333,
+   "raw_frames_30fps": 127,
+   "active_frames": null,
+   "active_source": null
+  },
+  "praktik": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "presentasi": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "presiden": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "prestasi": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pribadi": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "profesional": {
+   "fps": 30.0,
+   "raw_frames": 155,
+   "raw_duration_s": 5.1667,
+   "raw_frames_30fps": 155,
+   "active_frames": null,
+   "active_source": null
+  },
+  "program": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "promosi": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "proposal": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "proses": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "protes": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "provinsi": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "proyek": {
+   "fps": 30.0,
+   "raw_frames": 74,
+   "raw_duration_s": 2.4667,
+   "raw_frames_30fps": 74,
+   "active_frames": null,
+   "active_source": null
+  },
+  "psikologi": {
+   "fps": 30.0,
+   "raw_frames": 97,
+   "raw_duration_s": 3.2333,
+   "raw_frames_30fps": 97,
+   "active_frames": null,
+   "active_source": null
+  },
+  "puas": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pujian": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pukul": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pulang": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pulpen": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "punya": {
+   "fps": 30.0,
+   "raw_frames": 40,
+   "raw_duration_s": 1.3333,
+   "raw_frames_30fps": 40,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pusat": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pusatkesehatan": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "pusing": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "putar": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "putus": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "q": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "r": {
+   "fps": 30.0,
+   "raw_frames": 43,
+   "raw_duration_s": 1.4333,
+   "raw_frames_30fps": 43,
+   "active_frames": null,
+   "active_source": null
+  },
+  "racun": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ragu": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rahasia": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "raja": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rajin": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rakyat": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ramah": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ramai": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rambut": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rangkul": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rangkum": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rapi": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rasa": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rawat": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rekam": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rekomendasi": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "relawan": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "renang": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rencana": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rendah": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "repot": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "respons": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "revisi": {
+   "fps": 30.0,
+   "raw_frames": 115,
+   "raw_duration_s": 3.8333,
+   "raw_frames_30fps": 115,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rezeki": {
+   "fps": 30.0,
+   "raw_frames": 75,
+   "raw_duration_s": 2.5,
+   "raw_frames_30fps": 75,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ribut": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rindu": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ringan": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "risiko": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ruang": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rugi": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rumah": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rumahsakit": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rumus": {
+   "fps": 30.0,
+   "raw_frames": 119,
+   "raw_duration_s": 3.9667,
+   "raw_frames_30fps": 119,
+   "active_frames": null,
+   "active_source": null
+  },
+  "rusak": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "s": {
+   "fps": 30.0,
+   "raw_frames": 36,
+   "raw_duration_s": 1.2,
+   "raw_frames_30fps": 36,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sabar": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sadar": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sah": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sahabat": {
+   "fps": 30.0,
+   "raw_frames": 157,
+   "raw_duration_s": 5.2333,
+   "raw_frames_30fps": 157,
+   "active_frames": null,
+   "active_source": null
+  },
+  "saing": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sakit": {
+   "fps": 30.0,
+   "raw_frames": 109,
+   "raw_duration_s": 3.6333,
+   "raw_frames_30fps": 109,
+   "active_frames": null,
+   "active_source": null
+  },
+  "saksi": {
+   "fps": 30.0,
+   "raw_frames": 119,
+   "raw_duration_s": 3.9667,
+   "raw_frames_30fps": 119,
+   "active_frames": null,
+   "active_source": null
+  },
+  "salah": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "salin": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sama": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sampah": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sampai": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "samping": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "santai": {
+   "fps": 30.0,
+   "raw_frames": 142,
+   "raw_duration_s": 4.7333,
+   "raw_frames_30fps": 142,
+   "active_frames": null,
+   "active_source": null
+  },
+  "saran": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "satpam": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "satu": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "saudara": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "saya": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": 49,
+   "active_source": "saya_upper_body_frames.csv"
+  },
+  "sayur": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sebab": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sebar": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sebentar": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sederhana": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sedih": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "segitiga": {
+   "fps": 30.0,
+   "raw_frames": 53,
+   "raw_duration_s": 1.7667,
+   "raw_frames_30fps": 53,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sehat": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sejarah": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sekarang": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sekolah": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sekretaris": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "selatan": {
+   "fps": 30.0,
+   "raw_frames": 49,
+   "raw_duration_s": 1.6333,
+   "raw_frames_30fps": 49,
+   "active_frames": null,
+   "active_source": null
+  },
+  "seleksi": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "selesai": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sembah": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sembilan": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sembuh": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "semester": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sempit": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sempurna": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sengaja": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sensitif": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sensor": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sentuh": {
+   "fps": 30.0,
+   "raw_frames": 84,
+   "raw_duration_s": 2.8,
+   "raw_frames_30fps": 84,
+   "active_frames": null,
+   "active_source": null
+  },
+  "senyum": {
+   "fps": 30.0,
+   "raw_frames": 124,
+   "raw_duration_s": 4.1333,
+   "raw_frames_30fps": 124,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sepakat": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sepenuhnya": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sepi": {
+   "fps": 30.0,
+   "raw_frames": 139,
+   "raw_duration_s": 4.6333,
+   "raw_frames_30fps": 139,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sepuluh": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "serius": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sertifikat": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "seru": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sesat": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sesuai": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "setuju": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "siapa": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sibuk": {
+   "fps": 30.0,
+   "raw_frames": 121,
+   "raw_duration_s": 4.0333,
+   "raw_frames_30fps": 121,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sifat": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sikap": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "simak": {
+   "fps": 30.0,
+   "raw_frames": 64,
+   "raw_duration_s": 2.1333,
+   "raw_frames_30fps": 64,
+   "active_frames": null,
+   "active_source": null
+  },
+  "simpan": {
+   "fps": 30.0,
+   "raw_frames": 91,
+   "raw_duration_s": 3.0333,
+   "raw_frames_30fps": 91,
+   "active_frames": null,
+   "active_source": null
+  },
+  "simulasi": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "singkat": {
+   "fps": 30.0,
+   "raw_frames": 125,
+   "raw_duration_s": 4.1667,
+   "raw_frames_30fps": 125,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sinyal": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sistem": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "siswa": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "skripsi": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "soal": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "solusi": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sombong": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sopan": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sosial": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "spesifik": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "stabil": {
+   "fps": 30.0,
+   "raw_frames": 61,
+   "raw_duration_s": 2.0333,
+   "raw_frames_30fps": 61,
+   "active_frames": null,
+   "active_source": null
+  },
+  "staf": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "standar": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "status": {
+   "fps": 30.0,
+   "raw_frames": 100,
+   "raw_duration_s": 3.3333,
+   "raw_frames_30fps": 100,
+   "active_frames": null,
+   "active_source": null
+  },
+  "strategi": {
+   "fps": 30.0,
+   "raw_frames": 51,
+   "raw_duration_s": 1.7,
+   "raw_frames_30fps": 51,
+   "active_frames": null,
+   "active_source": null
+  },
+  "stress": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "struktur": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "suami": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "suasana": {
+   "fps": 30.0,
+   "raw_frames": 106,
+   "raw_duration_s": 3.5333,
+   "raw_frames_30fps": 106,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sudah": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "suka": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sukses": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sulit": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sumber": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sumpah": {
+   "fps": 30.0,
+   "raw_frames": 125,
+   "raw_duration_s": 4.1667,
+   "raw_frames_30fps": 125,
+   "active_frames": null,
+   "active_source": null
+  },
+  "sungai": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "surat": {
+   "fps": 30.0,
+   "raw_frames": 41,
+   "raw_duration_s": 1.3667,
+   "raw_frames_30fps": 41,
+   "active_frames": null,
+   "active_source": null
+  },
+  "surga": {
+   "fps": 30.0,
+   "raw_frames": 68,
+   "raw_duration_s": 2.2667,
+   "raw_frames_30fps": 68,
+   "active_frames": null,
+   "active_source": null
+  },
+  "survei": {
+   "fps": 30.0,
+   "raw_frames": 126,
+   "raw_duration_s": 4.2,
+   "raw_frames_30fps": 126,
+   "active_frames": null,
+   "active_source": null
+  },
+  "susu": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "susun": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "swasta": {
+   "fps": 30.0,
+   "raw_frames": 132,
+   "raw_duration_s": 4.4,
+   "raw_frames_30fps": 132,
+   "active_frames": null,
+   "active_source": null
+  },
+  "syarat": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "syukur": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "t": {
+   "fps": 30.0,
+   "raw_frames": 35,
+   "raw_duration_s": 1.1667,
+   "raw_frames_30fps": 35,
+   "active_frames": null,
+   "active_source": null
+  },
+  "taat": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tabrak": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tabung": {
+   "fps": 30.0,
+   "raw_frames": 87,
+   "raw_duration_s": 2.9,
+   "raw_frames_30fps": 87,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tabur": {
+   "fps": 30.0,
+   "raw_frames": 98,
+   "raw_duration_s": 3.2667,
+   "raw_frames_30fps": 98,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tahap": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tahun": {
+   "fps": 30.0,
+   "raw_frames": 122,
+   "raw_duration_s": 4.0667,
+   "raw_frames_30fps": 122,
+   "active_frames": null,
+   "active_source": null
+  },
+  "takdir": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tampil": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanah": {
+   "fps": 30.0,
+   "raw_frames": 116,
+   "raw_duration_s": 3.8667,
+   "raw_frames_30fps": 116,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanam": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanda": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tangan": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanggal": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanggap": {
+   "fps": 30.0,
+   "raw_frames": 66,
+   "raw_duration_s": 2.2,
+   "raw_frames_30fps": 66,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tangkap": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tanya": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "target": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tas": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tatap": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tawar": {
+   "fps": 30.0,
+   "raw_frames": 106,
+   "raw_duration_s": 3.5333,
+   "raw_frames_30fps": 106,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tebal": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tegur": {
+   "fps": 30.0,
+   "raw_frames": 86,
+   "raw_duration_s": 2.8667,
+   "raw_frames_30fps": 86,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teh": {
+   "fps": 30.0,
+   "raw_frames": 96,
+   "raw_duration_s": 3.2,
+   "raw_frames_30fps": 96,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tekan": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teknik": {
+   "fps": 30.0,
+   "raw_frames": 79,
+   "raw_duration_s": 2.6333,
+   "raw_frames_30fps": 79,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teknologi": {
+   "fps": 30.0,
+   "raw_frames": 132,
+   "raw_duration_s": 4.4,
+   "raw_frames_30fps": 132,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teks": {
+   "fps": 30.0,
+   "raw_frames": 125,
+   "raw_duration_s": 4.1667,
+   "raw_frames_30fps": 125,
+   "active_frames": null,
+   "active_source": null
+  },
+  "telat": {
+   "fps": 30.0,
+   "raw_frames": 83,
+   "raw_duration_s": 2.7667,
+   "raw_frames_30fps": 83,
+   "active_frames": null,
+   "active_source": null
+  },
+  "telepon": {
+   "fps": 30.0,
+   "raw_frames": 47,
+   "raw_duration_s": 1.5667,
+   "raw_frames_30fps": 47,
+   "active_frames": null,
+   "active_source": null
+  },
+  "telinga": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teliti": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tema": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teman": {
+   "fps": 30.0,
+   "raw_frames": 115,
+   "raw_duration_s": 3.8333,
+   "raw_frames_30fps": 115,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tembak": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tembus": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tempat": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "temu": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tengah": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tentang": {
+   "fps": 30.0,
+   "raw_frames": 102,
+   "raw_duration_s": 3.4,
+   "raw_frames_30fps": 102,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tentu": {
+   "fps": 30.0,
+   "raw_frames": 70,
+   "raw_duration_s": 2.3333,
+   "raw_frames_30fps": 70,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teori": {
+   "fps": 30.0,
+   "raw_frames": 42,
+   "raw_duration_s": 1.4,
+   "raw_frames_30fps": 42,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tepat": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terang": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terap": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terbang": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tergantung": {
+   "fps": 30.0,
+   "raw_frames": 140,
+   "raw_duration_s": 4.6667,
+   "raw_frames_30fps": 140,
+   "active_frames": null,
+   "active_source": null
+  },
+  "teriak": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terima": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ternak": {
+   "fps": 30.0,
+   "raw_frames": 67,
+   "raw_duration_s": 2.2333,
+   "raw_frames_30fps": 67,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terserah": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "terus": {
+   "fps": 30.0,
+   "raw_frames": 107,
+   "raw_duration_s": 3.5667,
+   "raw_frames_30fps": 107,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tes": {
+   "fps": 30.0,
+   "raw_frames": 112,
+   "raw_duration_s": 3.7333,
+   "raw_frames_30fps": 112,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tetangga": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tidak": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tiga": {
+   "fps": 30.0,
+   "raw_frames": 60,
+   "raw_duration_s": 2.0,
+   "raw_frames_30fps": 60,
+   "active_frames": null,
+   "active_source": null
+  },
+  "timur": {
+   "fps": 30.0,
+   "raw_frames": 54,
+   "raw_duration_s": 1.8,
+   "raw_frames_30fps": 54,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tinggal": {
+   "fps": 30.0,
+   "raw_frames": 88,
+   "raw_duration_s": 2.9333,
+   "raw_frames_30fps": 88,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tinggi": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tingkat": {
+   "fps": 30.0,
+   "raw_frames": 113,
+   "raw_duration_s": 3.7667,
+   "raw_frames_30fps": 113,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tipis": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "titip": {
+   "fps": 30.0,
+   "raw_frames": 45,
+   "raw_duration_s": 1.5,
+   "raw_frames_30fps": 45,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tolak": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "toleran": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "toleransi": {
+   "fps": 30.0,
+   "raw_frames": 101,
+   "raw_duration_s": 3.3667,
+   "raw_frames_30fps": 101,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tonton": {
+   "fps": 30.0,
+   "raw_frames": 104,
+   "raw_duration_s": 3.4667,
+   "raw_frames_30fps": 104,
+   "active_frames": null,
+   "active_source": null
+  },
+  "topik": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "transparan": {
+   "fps": 30.0,
+   "raw_frames": 127,
+   "raw_duration_s": 4.2333,
+   "raw_frames_30fps": 127,
+   "active_frames": null,
+   "active_source": null
+  },
+  "transportasi": {
+   "fps": 30.0,
+   "raw_frames": 108,
+   "raw_duration_s": 3.6,
+   "raw_frames_30fps": 108,
+   "active_frames": null,
+   "active_source": null
+  },
+  "trauma": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tua": {
+   "fps": 30.0,
+   "raw_frames": 94,
+   "raw_duration_s": 3.1333,
+   "raw_frames_30fps": 94,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tugas": {
+   "fps": 30.0,
+   "raw_frames": 62,
+   "raw_duration_s": 2.0667,
+   "raw_frames_30fps": 62,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tujuan": {
+   "fps": 30.0,
+   "raw_frames": 76,
+   "raw_duration_s": 2.5333,
+   "raw_frames_30fps": 76,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tujuh": {
+   "fps": 30.0,
+   "raw_frames": 44,
+   "raw_duration_s": 1.4667,
+   "raw_frames_30fps": 44,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tukang": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tukar": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tulis": {
+   "fps": 30.0,
+   "raw_frames": 125,
+   "raw_duration_s": 4.1667,
+   "raw_frames_30fps": 125,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tulus": {
+   "fps": 30.0,
+   "raw_frames": 65,
+   "raw_duration_s": 2.1667,
+   "raw_frames_30fps": 65,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tumbuh": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tumbuhan": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tunda": {
+   "fps": 30.0,
+   "raw_frames": 92,
+   "raw_duration_s": 3.0667,
+   "raw_frames_30fps": 92,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tunggal": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tunjuk": {
+   "fps": 30.0,
+   "raw_frames": 99,
+   "raw_duration_s": 3.3,
+   "raw_frames_30fps": 99,
+   "active_frames": null,
+   "active_source": null
+  },
+  "turun": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "tutup": {
+   "fps": 30.0,
+   "raw_frames": 73,
+   "raw_duration_s": 2.4333,
+   "raw_frames_30fps": 73,
+   "active_frames": null,
+   "active_source": null
+  },
+  "u": {
+   "fps": 30.0,
+   "raw_frames": 25,
+   "raw_duration_s": 0.8333,
+   "raw_frames_30fps": 25,
+   "active_frames": null,
+   "active_source": null
+  },
+  "uang": {
+   "fps": 30.0,
+   "raw_frames": 89,
+   "raw_duration_s": 2.9667,
+   "raw_frames_30fps": 89,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ubah": {
+   "fps": 30.0,
+   "raw_frames": 81,
+   "raw_duration_s": 2.7,
+   "raw_frames_30fps": 81,
+   "active_frames": null,
+   "active_source": null
+  },
+  "udang": {
+   "fps": 30.0,
+   "raw_frames": 85,
+   "raw_duration_s": 2.8333,
+   "raw_frames_30fps": 85,
+   "active_frames": null,
+   "active_source": null
+  },
+  "udara": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "uji": {
+   "fps": 30.0,
+   "raw_frames": 118,
+   "raw_duration_s": 3.9333,
+   "raw_frames_30fps": 118,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ujian": {
+   "fps": 30.0,
+   "raw_frames": 127,
+   "raw_duration_s": 4.2333,
+   "raw_frames_30fps": 127,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ukur": {
+   "fps": 30.0,
+   "raw_frames": 120,
+   "raw_duration_s": 4.0,
+   "raw_frames_30fps": 120,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ulang": {
+   "fps": 30.0,
+   "raw_frames": 108,
+   "raw_duration_s": 3.6,
+   "raw_frames_30fps": 108,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ular": {
+   "fps": 30.0,
+   "raw_frames": 95,
+   "raw_duration_s": 3.1667,
+   "raw_frames_30fps": 95,
+   "active_frames": null,
+   "active_source": null
+  },
+  "umum": {
+   "fps": 30.0,
+   "raw_frames": 72,
+   "raw_duration_s": 2.4,
+   "raw_frames_30fps": 72,
+   "active_frames": null,
+   "active_source": null
+  },
+  "umur": {
+   "fps": 30.0,
+   "raw_frames": 80,
+   "raw_duration_s": 2.6667,
+   "raw_frames_30fps": 80,
+   "active_frames": null,
+   "active_source": null
+  },
+  "undang": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "undangan": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "undur": {
+   "fps": 30.0,
+   "raw_frames": 59,
+   "raw_duration_s": 1.9667,
+   "raw_frames_30fps": 59,
+   "active_frames": null,
+   "active_source": null
+  },
+  "ungkap": {
+   "fps": 30.0,
+   "raw_frames": 63,
+   "raw_duration_s": 2.1,
+   "raw_frames_30fps": 63,
+   "active_frames": null,
+   "active_source": null
+  },
+  "untuk": {
+   "fps": 30.0,
+   "raw_frames": 57,
+   "raw_duration_s": 1.9,
+   "raw_frames_30fps": 57,
+   "active_frames": null,
+   "active_source": null
+  },
+  "untung": {
+   "fps": 30.0,
+   "raw_frames": 55,
+   "raw_duration_s": 1.8333,
+   "raw_frames_30fps": 55,
+   "active_frames": null,
+   "active_source": null
+  },
+  "urusan": {
+   "fps": 30.0,
+   "raw_frames": 38,
+   "raw_duration_s": 1.2667,
+   "raw_frames_30fps": 38,
+   "active_frames": null,
+   "active_source": null
+  },
+  "usaha": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "usang": {
+   "fps": 30.0,
+   "raw_frames": 50,
+   "raw_duration_s": 1.6667,
+   "raw_frames_30fps": 50,
+   "active_frames": null,
+   "active_source": null
+  },
+  "usir": {
+   "fps": 30.0,
+   "raw_frames": 69,
+   "raw_duration_s": 2.3,
+   "raw_frames_30fps": 69,
+   "active_frames": null,
+   "active_source": null
+  },
+  "usul": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "utara": {
+   "fps": 30.0,
+   "raw_frames": 56,
+   "raw_duration_s": 1.8667,
+   "raw_frames_30fps": 56,
+   "active_frames": null,
+   "active_source": null
+  },
+  "v": {
+   "fps": 30.0,
+   "raw_frames": 22,
+   "raw_duration_s": 0.7333,
+   "raw_frames_30fps": 22,
+   "active_frames": null,
+   "active_source": null
+  },
+  "variasi": {
+   "fps": 30.0,
+   "raw_frames": 52,
+   "raw_duration_s": 1.7333,
+   "raw_frames_30fps": 52,
+   "active_frames": null,
+   "active_source": null
+  },
+  "video": {
+   "fps": 30.0,
+   "raw_frames": 143,
+   "raw_duration_s": 4.7667,
+   "raw_frames_30fps": 143,
+   "active_frames": null,
+   "active_source": null
+  },
+  "visual": {
+   "fps": 30.0,
+   "raw_frames": 103,
+   "raw_duration_s": 3.4333,
+   "raw_frames_30fps": 103,
+   "active_frames": null,
+   "active_source": null
+  },
+  "vokasi": {
+   "fps": 30.0,
+   "raw_frames": 71,
+   "raw_duration_s": 2.3667,
+   "raw_frames_30fps": 71,
+   "active_frames": null,
+   "active_source": null
+  },
+  "w": {
+   "fps": 30.0,
+   "raw_frames": 28,
+   "raw_duration_s": 0.9333,
+   "raw_frames_30fps": 28,
+   "active_frames": null,
+   "active_source": null
+  },
+  "wajar": {
+   "fps": 30.0,
+   "raw_frames": 119,
+   "raw_duration_s": 3.9667,
+   "raw_frames_30fps": 119,
+   "active_frames": null,
+   "active_source": null
+  },
+  "wajib": {
+   "fps": 30.0,
+   "raw_frames": 93,
+   "raw_duration_s": 3.1,
+   "raw_frames_30fps": 93,
+   "active_frames": null,
+   "active_source": null
+  },
+  "waktu": {
+   "fps": 30.0,
+   "raw_frames": 78,
+   "raw_duration_s": 2.6,
+   "raw_frames_30fps": 78,
+   "active_frames": null,
+   "active_source": null
+  },
+  "walikota": {
+   "fps": 30.0,
+   "raw_frames": 90,
+   "raw_duration_s": 3.0,
+   "raw_frames_30fps": 90,
+   "active_frames": null,
+   "active_source": null
+  },
+  "warna": {
+   "fps": 30.0,
+   "raw_frames": 77,
+   "raw_duration_s": 2.5667,
+   "raw_frames_30fps": 77,
+   "active_frames": null,
+   "active_source": null
+  },
+  "wawancara": {
+   "fps": 30.0,
+   "raw_frames": 105,
+   "raw_duration_s": 3.5,
+   "raw_frames_30fps": 105,
+   "active_frames": null,
+   "active_source": null
+  },
+  "wirausaha": {
+   "fps": 30.0,
+   "raw_frames": 58,
+   "raw_duration_s": 1.9333,
+   "raw_frames_30fps": 58,
+   "active_frames": null,
+   "active_source": null
+  },
+  "wisata": {
+   "fps": 30.0,
+   "raw_frames": 82,
+   "raw_duration_s": 2.7333,
+   "raw_frames_30fps": 82,
+   "active_frames": null,
+   "active_source": null
+  },
+  "x": {
+   "fps": 30.0,
+   "raw_frames": 24,
+   "raw_duration_s": 0.8,
+   "raw_frames_30fps": 24,
+   "active_frames": null,
+   "active_source": null
+  },
+  "y": {
+   "fps": 30.0,
+   "raw_frames": 37,
+   "raw_duration_s": 1.2333,
+   "raw_frames_30fps": 37,
+   "active_frames": null,
+   "active_source": null
+  },
+  "z": {
+   "fps": 30.0,
+   "raw_frames": 26,
+   "raw_duration_s": 0.8667,
+   "raw_frames_30fps": 26,
+   "active_frames": null,
+   "active_source": null
+  }
+ }
+}
