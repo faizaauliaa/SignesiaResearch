@@ -4238,8 +4238,8 @@
    "raw_frames": 64,
    "raw_duration_s": 2.1333,
    "raw_frames_30fps": 64,
-   "active_frames": null,
-   "active_source": null
+   "active_frames": 64,
+   "active_source": "lapar_upper_body_frames.csv"
   },
   "lapor": {
    "fps": 30.0,

@@ -1074,6 +1074,12 @@ def prepare_armature_for_baking(action_name):
             extra_obj.hide_viewport = True
             extra_obj.hide_render = True
 
+    mesh_obj = bpy.data.objects.get("character_575873.001")
+    if mesh_obj:
+        # Sembunyikan mesh karakter selama kalkulasi pose agar view_layer.update()
+        # tidak mengulang skinning ribuan vertex tiap langkah (cegah UI Blender macet)
+        mesh_obj.hide_viewport = True
+
     armature.hide_viewport = False
     bpy.context.view_layer.objects.active = armature
     armature.select_set(True)
@@ -1111,7 +1117,6 @@ def write_keyframes_and_finalize(armature, full_quats, active_bones, segments=No
     scene.frame_end = n_frames
 
     for f_idx in range(1, n_frames + 1):
-        scene.frame_set(f_idx)
         frame_d = full_quats[f_idx - 1]
         for b_name in active_bones:
             pb = armature.pose.bones[b_name]
@@ -1139,6 +1144,7 @@ def write_keyframes_and_finalize(armature, full_quats, active_bones, segments=No
     armature.select_set(False)
     mesh_obj = bpy.data.objects.get("character_575873.001")
     if mesh_obj:
+        mesh_obj.hide_viewport = False
         bpy.context.view_layer.objects.active = mesh_obj
     scene.frame_set(1)
 
@@ -1442,37 +1448,171 @@ class SIGNESIA_OT_EstimateDuration(bpy.types.Operator):
 
 
 class SIGNESIA_OT_RunSentence(bpy.types.Operator):
+    """Modal operator non-blocking agar GUI Blender tidak pernah Not Responding."""
     bl_idname = "signesia.run_sentence"
     bl_label = "Peragakan Kalimat / Paragraf"
     bl_description = "Ketik kalimat atau paragraf lalu gabungkan kata dari dataset menjadi animasi avatar 3D di Blender"
 
-    def execute(self, context):
+    _timer = None
+    _proc = None
+    _sentence = ""
+    _phase = "INIT"
+    _seq_tokens = None
+    _unique_words = None
+    _word_idx = 0
+    _word_cache = None
+    _prep = None
+    _rig = None
+
+    def _finish_cleanup(self, context):
+        wm = context.window_manager
+        if self._timer is not None:
+            wm.event_timer_remove(self._timer)
+            self._timer = None
+        mesh_obj = bpy.data.objects.get("character_575873.001")
+        if mesh_obj:
+            mesh_obj.hide_viewport = False
+
+    def invoke(self, context, event):
         scene = context.scene
-        sentence = scene.signesia_sentence.strip()
-        if not sentence:
+        self._sentence = scene.signesia_sentence.strip()
+        if not self._sentence:
             self.report({"WARNING"}, "Ketik kalimat atau paragraf terlebih dahulu.")
             return {"CANCELLED"}
 
+        from sentence_word_extractor import resolve_text_plan, is_word_ready, build_vocabulary_index
+        vocab = build_vocabulary_index(save=False)
+        plan = resolve_text_plan(
+            self._sentence,
+            allow_fingerspelling=scene.signesia_allow_fingerspell,
+            skip_function_words=True,
+            vocab_set=set(vocab["all_words"]),
+        )
+        seq = plan["sequence"]
+        if not seq:
+            self.report({"ERROR"}, f"Tidak ada kata yang cocok di dataset untuk: '{self._sentence}'")
+            return {"CANCELLED"}
+
+        self._prep = {
+            "plan": plan,
+            "tokens": seq,
+            "words": [t["word"] for t in seq],
+            "missing": [t["input_token"] for s in plan["sentences"] for t in s["tokens"] if t["match_type"] == "missing"],
+            "skipped_function_words": [t["input_token"] for s in plan["sentences"] for t in s["tokens"] if t["match_type"] == "function_word_skipped"],
+        }
+        need_extract = [t["word"] for t in seq if not is_word_ready(t["word"])[0]]
+        self._proc = None
+        self._word_idx = 0
+        self._word_cache = {}
+        self._rig = None
+
+        if need_extract and VENV_PYTHON.exists() and WORD_EXTRACTOR_SCRIPT.exists():
+            cmd = [str(VENV_PYTHON), str(WORD_EXTRACTOR_SCRIPT), "--sentence", self._sentence]
+            if not scene.signesia_allow_fingerspell:
+                cmd.append("--no-fingerspell")
+            flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+            self._proc = subprocess.Popen(
+                cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, creationflags=flags
+            )
+            self._phase = "EXTRACT"
+            scene.signesia_status = f"Mengekstrak {len(set(need_extract))} kata dari video..."
+        else:
+            self._phase = "PREP_RIG"
+            scene.signesia_status = "Menyiapkan armature..."
+
+        wm = context.window_manager
+        self._timer = wm.event_timer_add(0.1, window=context.window)
+        wm.modal_handler_add(self)
+        return {"RUNNING_MODAL"}
+
+    def execute(self, context):
+        # Fallback bila dipanggil lewat skrip non-interaktif (mis. preset operator)
+        return self.invoke(context, None)
+
+    def modal(self, context, event):
+        if event.type != "TIMER":
+            return {"PASS_THROUGH"}
+        scene = context.scene
+
         try:
-            meta = apply_sentence_animation(
-                sentence=sentence,
-                source=DEFAULT_SOURCE,
-                transition_frames=scene.signesia_transition_frames,
-                sentence_pause_frames=scene.signesia_pause_frames,
-                trim_idle=scene.signesia_trim_idle,
-                allow_fingerspell=scene.signesia_allow_fingerspell,
-            )
-            scene.signesia_status = (
-                f"OK: {meta['duration_human']} | {len(meta['words'])} isyarat ({meta['total_frames']}f)"
-            )
-            if not context.screen.is_animation_playing:
-                bpy.ops.screen.animation_play()
-            self.report({"INFO"}, f"Animasi siap: {meta['duration_human']} ({meta['total_frames']} frame).")
-            return {"FINISHED"}
+            if self._phase == "EXTRACT":
+                ret = self._proc.poll()
+                if ret is None:
+                    return {"RUNNING_MODAL"}
+                out, err = self._proc.communicate()
+                if ret != 0:
+                    raise RuntimeError(err or "Ekstraksi kata gagal.")
+                marker = "===SIGNESIA_JSON_START==="
+                if marker in out:
+                    self._prep = json.loads(out.split(marker, 1)[1].strip())
+                self._phase = "PREP_RIG"
+                return {"RUNNING_MODAL"}
+
+            if self._phase == "PREP_RIG":
+                seq = self._prep.get("tokens") or [{"word": w, "sentence_index": 1} for w in self._prep.get("words", [])]
+                if not seq:
+                    raise ValueError("Tidak ada kata yang siap diperagakan.")
+                self._seq_tokens = seq
+                self._unique_words = list(dict.fromkeys(t["word"] for t in seq))
+                slug = "_".join(t["word"] for t in seq)[:40]
+                self._rig = prepare_armature_for_baking(f"Signesia_Kalimat_{slug}")
+                self._phase = "COMPUTE_WORD"
+                scene.signesia_status = f"Memproses kata 1/{len(self._unique_words)}..."
+                return {"RUNNING_MODAL"}
+
+            if self._phase == "COMPUTE_WORD":
+                armature, _, active_bones, sh_w_av, L1_arm, L2_arm = self._rig
+                if self._word_idx < len(self._unique_words):
+                    w = self._unique_words[self._word_idx]
+                    rows, true_rows = load_word_rows(w, source=DEFAULT_SOURCE)
+                    c_log = []
+                    q_seq = compute_word_bone_quaternions(
+                        armature, rows, true_rows, DEFAULT_SOURCE, active_bones,
+                        sh_w_av, L1_arm, L2_arm, trim_idle=scene.signesia_trim_idle, contact_log=c_log,
+                    )
+                    self._word_cache[w] = (q_seq, c_log)
+                    self._word_idx += 1
+                    scene.signesia_status = (
+                        f"Memproses {w} ({self._word_idx}/{len(self._unique_words)})..."
+                    )
+                    return {"RUNNING_MODAL"}
+
+                from signesia_duration import format_duration, load_duration_index, refresh_word_active_frames
+                word_sequences = [
+                    (t["word"], self._word_cache[t["word"]][0], t.get("sentence_index", 1), self._word_cache[t["word"]][1])
+                    for t in self._seq_tokens
+                ]
+                full_quats, segments, frame_info = stitch_sentence_quaternions(
+                    word_sequences, active_bones,
+                    transition_frames=scene.signesia_transition_frames,
+                    sentence_pause_frames=scene.signesia_pause_frames,
+                )
+                rig_metrics = _evaluate_paragraph_rig_metrics(armature, full_quats, active_bones, frame_info)
+                write_keyframes_and_finalize(armature, full_quats, active_bones, segments=segments)
+
+                total_frames = len(full_quats)
+                duration_human = format_duration(total_frames / float(PLAYBACK_FPS))
+                dur_idx = load_duration_index()
+                if dur_idx is not None:
+                    refresh_word_active_frames(dur_idx, [t["word"] for t in self._seq_tokens])
+
+                scene["signesia_last_segments"] = json.dumps(segments, ensure_ascii=False)
+                scene["signesia_duration_label"] = f"{duration_human} ({total_frames}f @ {PLAYBACK_FPS}fps)"
+                scene.signesia_status = f"OK: {duration_human} | {len(segments)} isyarat ({total_frames}f)"
+
+                self._finish_cleanup(context)
+                if not context.screen.is_animation_playing:
+                    bpy.ops.screen.animation_play()
+                self.report({"INFO"}, f"Animasi siap: {duration_human} ({total_frames} frame).")
+                return {"FINISHED"}
+
         except Exception as exc:
+            self._finish_cleanup(context)
             scene.signesia_status = f"Error: {exc}"
             self.report({"ERROR"}, str(exc))
             return {"CANCELLED"}
+
+        return {"RUNNING_MODAL"}
 
 
 class SIGNESIA_OT_SetPresetSentence(bpy.types.Operator):
@@ -1482,7 +1622,7 @@ class SIGNESIA_OT_SetPresetSentence(bpy.types.Operator):
 
     def execute(self, context):
         context.scene.signesia_sentence = self.preset_text
-        return bpy.ops.signesia.run_sentence()
+        return bpy.ops.signesia.run_sentence("INVOKE_DEFAULT")
 
 
 class SIGNESIA_PT_SentencePanel(bpy.types.Panel):
@@ -1721,20 +1861,13 @@ def main():
             print(f"Mainfile diperbarui: {main_blend}")
         return
 
-    # Mode dijalankan langsung dari tombol Run Script di dalam UI Blender (tanpa CLI --)
+    # Mode dijalankan langsung dari tombol Run Script di dalam UI Blender (tanpa CLI --):
+    # Hanya daftarkan panel Signesia secara instan (<0.3 detik) agar Blender tidak macet / Not Responding!
     if "--" not in sys.argv:
-        # Jika dijalankan dari Scripting tab Blender, daftarkan UI panel & jalankan kalimat default
-        meta = apply_sentence_animation(
-            sentence=bpy.context.scene.signesia_sentence or DEFAULT_SENTENCE,
-            source=args["source"],
-            transition_frames=bpy.context.scene.signesia_transition_frames,
-            sentence_pause_frames=bpy.context.scene.signesia_pause_frames,
-            trim_idle=bpy.context.scene.signesia_trim_idle,
-            allow_fingerspell=bpy.context.scene.signesia_allow_fingerspell,
-        )
-        bpy.context.scene.signesia_status = (
-            f"OK: {meta['duration_human']} | {len(meta['words'])} isyarat ({meta['total_frames']}f)"
-        )
+        scene = bpy.context.scene
+        if not scene.signesia_status:
+            scene.signesia_status = "Panel aktif! Tekan N -> Signesia lalu klik Peragakan Teks."
+        print("[SIGNESIA] Panel UI aktif di Sidebar 3D Viewport (tekan N -> tab Signesia).")
         return
 
     if args["video"] == "all":
