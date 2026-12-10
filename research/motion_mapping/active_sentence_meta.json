@@ -1,0 +1,43 @@
+{
+  "sentence": "saya mau belajar sekarang",
+  "words": [
+    "saya",
+    "mau",
+    "belajar",
+    "sekarang"
+  ],
+  "missing": [],
+  "total_frames": 328,
+  "transition_frames": 8,
+  "trim_idle": true,
+  "segments": [
+    {
+      "index": 1,
+      "word": "saya",
+      "start_frame": 1,
+      "end_frame": 49,
+      "num_frames": 49
+    },
+    {
+      "index": 2,
+      "word": "mau",
+      "start_frame": 58,
+      "end_frame": 137,
+      "num_frames": 80
+    },
+    {
+      "index": 3,
+      "word": "belajar",
+      "start_frame": 146,
+      "end_frame": 229,
+      "num_frames": 84
+    },
+    {
+      "index": 4,
+      "word": "sekarang",
+      "start_frame": 238,
+      "end_frame": 328,
+      "num_frames": 91
+    }
+  ]
+}

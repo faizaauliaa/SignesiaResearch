@@ -10,6 +10,11 @@ models/*.task
 *.pt
 *.npy
 
+*.blend1
+*.zip
+
 .vscode/
 .DS_Store
 __MACOSX/
+
+!research/motion_mapping/avatar_evaluation/*.csv
