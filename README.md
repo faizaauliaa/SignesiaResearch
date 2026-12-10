@@ -8,9 +8,32 @@ Penelitian optimasi representasi spatio-temporal landmark MediaPipe menggunakan 
 
 ## Overview
 
-Penelitian ini mengolah video bahasa isyarat menjadi landmark 75-node (pose tubuh atas + kedua tangan), merepresentasikan dinamika spasial dan temporal menggunakan **GCN+GRU** (validasi **5-Fold LOVO**), mengintegrasikan **Z-Filter** (Savitzky-Golay Centered $W=7, p=2$), lalu memetakannya ke armature tubuh atas 3D di **Blender 5.2**.
+### Apa itu SignesiaResearch?
+**SignesiaResearch** adalah bagian dari sistem penerjemah teks ke Bahasa Isyarat Indonesia (**BISINDO**) berbasis **Avatar 3D** di Blender. Pengguna cukup mengetikkan kata, kalimat, hingga paragraf bahasa Indonesia, dan sistem mengolah data gerakan isyarat asli menjadi animasi avatar 3D (tubuh atas, lengan, telapak tangan, dan jari tangan) yang akurat, halus, serta dapat dievaluasi secara kuantitatif.
 
-Pada tahap animasi avatar, sistem dilengkapi **Analytical 2-Bone IK + Closed-Loop Bimanual Contact Solver**, perluasan kamus bahasa Indonesia (`signesia_lexicon.py`), penyambungan kalimat/paragraf otomatis dengan transisi **Cosine-Eased Quaternion SLERP**, serta **pemberitahuan estimasi durasi peragaan** (detik/menit @ 30 fps) yang dihitung langsung dari 1.033 video dataset.
+### Latar Belakang Masalah yang Diselesaikan
+Mengubah video bahasa isyarat menjadi animasi avatar 3D dari landmark kamera 2D/3D (MediaPipe) sering mengalami 4 kendala utama:
+1. **Jitter & noise kedalaman (sumbu Z):** jari dan pergelangan tangan tampak bergetar atau patah-patah saat bergerak.
+2. **Distorsi relasi antar-sendi & dinamika gerak:** model yang hanya memproses frame secara terpisah gagal menjaga arah ayunan gerak dan konsistensi tulang antar waktu.
+3. **Kegagalan kontak dua tangan (*bimanual mismatch*):** pada isyarat dua tangan yang seharusnya saling bersentuhan (seperti `abjad`, `adab`, `adaptasi`), tangan avatar sering mengambang atau meleset beberapa sentimeter akibat perbedaan proporsi rig dengan tubuh signer asli.
+4. **Keterbatasan peragaan satu per satu kata:** video dataset berbentuk klip kata tunggal sehingga perlu mekanisme perluasan kosakata dan penyambungan kalimat/paragraf yang mengalir natural.
+
+### Dari Mana Data dan Modelnya Berasal?
+- **Dataset Video BISINDO:** terdiri dari **1.033 video glosa dasar (`.mp4`)** di `dataset/data/dataset/` (`1.032` video pada `30 fps` dan `1` video pada `50 fps`; rata-rata durasi `2.63 detik`, median `2.57 detik`).
+- **Ekstraksi Landmark (MediaPipe Pose & Hand):** setiap frame video diekstrak menjadi **75 node 3D** (`0–32` Pose tubuh/lengan, `33–53` Tangan Kiri, `54–74` Tangan Kanan).
+- **Pelatihan & Validasi Model `GCN+GRU`:** model Graph Convolutional Network + Gated Recurrent Unit mempelajari keterkaitan spasial struktur tulang sekaligus dinamika temporal antar-frame, dengan evaluasi silang **5-Fold Leave-One-Video-Out (LOVO)** pada 5 video uji representatif (`a`, `abjad`, `acak`, `adab`, `adaptasi`).
+- **Integrasi Modul Tim (`Z-Filter`):** menggabungkan filter Savitzky-Golay Centered ($W=7, p=2$) pada sumbu Z untuk meredam getaran frekuensi tinggi sambil menjaga bentuk puncak gestur.
+
+### Bagaimana Sistem Ini Bekerja?
+Berbeda dari *preprocessing* skeleton biasa yang hanya membersihkan koordinat, fokus penelitian ini adalah **mempertahankan informasi gerak (pose, arah, kecepatan, orientasi telapak tangan, serta sentuhan dua tangan)** hingga sampai ke animasi 3D di **Blender 5.2**:
+1. Teks/paragraf pengguna diterjemahkan oleh **`signesia_lexicon.py`** ke daftar glosa dataset menggunakan kamus 1.033 glosa + 207 sinonim/kata informal + 23 frasa multi-kata + pemecahan imbuhan K-T-S-P + kata ulang + angka + ejaan jari (`a–z`).
+2. **`signesia_duration.py`** menghitung pemberitahuan estimasi total durasi peragaan (`detik` / `menit @ 30 fps`) berdasarkan indeks durasi nyata 1.033 video dataset sebelum proses render dimulai.
+3. Prediksi **`GCN+GRU` + `Z-Filter`** dipetakan ke **48 tulang aktif** tubuh atas (`upper_body_bone_mapping.py`) lalu dihitung kinematikanya di Blender melalui **Analytical 2-Bone IK**, distribusi pronasi/supinasi telapak tangan, fleksi jari anatomis, serta **Closed-Loop Bimanual Contact Solver** agar kedua tangan bertemu secara presisi.
+4. Potongan gerak tiap kata dipangkas jeda diamnya dan dirangkai dengan **Cosine-Eased Quaternion SLERP** (`8 frame` transisi antar kata + `12 frame` jeda antar kalimat) langsung pada UI Panel non-blocking di Blender maupun CLI Python.
+
+### Untuk Apa Penelitian Ini Dibuat?
+- **Aksesibilitas & Edukasi Tuli / BISINDO:** menjadi fondasi antarmuka visual penerjemah teks/paragraf bahasa Indonesia menjadi peragaan avatar 3D Bahasa Isyarat yang mudah diuji langsung di Blender maupun dikembangkan ke aplikasi edukasi.
+- **Benchmark Ilmiah Kualitas Gerak Avatar 3D:** menyediakan metrik evaluasi kuantitatif menyeluruh (kesesuaian pose, error sudut sendi & telapak tangan, konsistensi panjang tulang, DTW lintasan, reduksi jitter/jerk dengan uji statistik Wilcoxon, akurasi kontak dua tangan, dan kehalusan transisi koartikulasi paragraf) sebagai dasar publikasi ilmiah dan pengembangan tim Signesia.
 
 ## Research Pipeline
 
@@ -109,6 +132,16 @@ Signesia_UpperBody_Development.blend  # File avatar 3D Blender utama
 - **Kehalusan transisi antar kata:** Intra-word angular step `2.2003°/frame`, Transition angular step `1.2603°/frame` (rasio `0.5728` — tidak ada lonjakan sudut di batas kata)
 
 ## Cara Menjalankan
+
+### Cara 1 — Langsung dari Panel UI Blender (Sidebar `N` -> `Signesia`)
+Cara paling praktis saat demo atau mencoba kalimat/paragraf baru langsung di tampilan 3D:
+1. Buka `Signesia_UpperBody_Development.blend` di Blender.
+2. Jika panel belum muncul, buka tab **Scripting** dan klik **Run Script** (instan, tidak membekukan Blender).
+3. Kembali ke **3D Viewport**, arahkan kursor ke area 3D lalu tekan tombol **`N`** di keyboard $\to$ pilih tab **`Signesia`**.
+4. Ketik kalimat atau paragraf di kolom **`Kalimat/Paragraf`** (atau pilih salah satu tombol **Contoh Kalimat & Paragraf**).
+5. Klik **`Cek Durasi`** untuk melihat pemberitahuan estimasi waktu peragaan, atau klik **`Peragakan Teks (Play)`** (non-blocking) untuk langsung menjalankan animasi di timeline Blender.
+
+### Cara 2 — Lewat Terminal (CLI)
 
 ```powershell
 # 1. Cek estimasi durasi & pemetaan kata paragraf tanpa render Blender
